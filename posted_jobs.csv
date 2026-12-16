@@ -1,4 +1,41 @@
 Job Title,Job Type,Job Qualifications,Job Experience,Job Location,Job Field,Date Posted,Deadline,Job Description,Application,Company URL,Company Name,Company Logo,Company Industry,Company Founded,Company Type,Company Website,Company Address,Company Details,Job URL,Estimated Deadline,Salary Range
+Performance Tools Engineer - NPU / Profiling & Tracing,Full-time,,,,Administration & Operations,2026-12-15,2027-03-16,"NPU(AI ) . .
+
+• , NVIDIA Nsight . AI , , , . Responsibilities and Opportunities
+
+•
+
+•
+
+•
+
+• — , API, , , — , , ,
+
+• — , ring buffer, cycle , cache flush — — , context, , ,
+
+•
+
+• logger
+
+• , overrun
+
+•
+
+• context — PCIe
+
+• , trace (SIMD, ), CLI
+
+• — trace , , AI trace — , , , CI Key Qualifications, 5 , tracer, C/C++ Python —
+
+• , , DMA, (PMU) lock-free (ring buffer ) cycle Linux —
+
+• Ideal Qualifications NVIDIA Nsight, Intel VTune, AMD u Prof, Arm Streamline GPU
+
+• NPU , CUPTI, Vulkan
+
+• Open CL API Linux perf, ftrace, e BPF, LTTng Perfetto, Chrome Trace trace trace Py Torch Profiler AI RTOS bare-metal ARMv 8-A(Cortex-A) PCIe SIMD
+
+• Rebellions is committed to fostering a diverse and inclusive workplace. We are an equal opportunity employer and value diversity within our company. We do not discriminate based on personal identity. Applicants who would like to contact us regarding the accessibility of our website or who need special assistance or a reasonable accommodation for any part of the application or hiring process may contact us at: recruit@rebellions. ai.",https://rebellions.ai/careers/,https://kr.linkedin.com/company/rebellions-ai,Rebellions,https://rebellions.ai/wp-content/uploads/2025/08/logo-dark-bg.svg,Oil & Gas / Energy,,,https://rebellions.ai/,"3F, 6 Jeongjail-ro 156beon-gil, Bundang-gu, Seongnam",AI .,https://kr.linkedin.com/jobs/view/performance-tools-engineer-npu-profiling-tracing-at-rebellions-4502646193,2027-03-16,
 Security Engineer,Full-time,,,",",Information Technology,2026-07-28,2027-03-16,"[DALPHA Security Engineer .]DALPHA 300 AI , 1, 500 AX AI . AI , , AI . AI AI , Cloud Product Security DALPHA Security Engineer .[ .]Security Engineer AI , , . .
 
 • , . AI

@@ -2180,3 +2180,58 @@ Join us in building the next frontier of intelligence.",https://kr.linkedin.com/
 • GCP, Kubernetes Terraform ISMS
 • ISO 27001
 • SOC 2 [ .] . recruiting@dalpha. so ! 1) . 2) () Operations . 30 . 3) () . 1 . 4) () . 1 . 5) 6)",s5_desc_email,en,"[DALPHA Security Engineer .]DALPHA 300 AI , 1, 500 AX AI . AI , , AI . AI AI , Cloud Product Security DALPHA Security Engineer .[ .]Security Engineer AI , , . . , . AI (AWS): IAM VPC , (Guard Duty WAF ) : ISMS ISO…"
+2d5fb95bfca436eb,posted,2026-12-16T19:40:08.899734,38180,https://southkorea.mimusjobs.com/job/performance-tools-engineer-npu-profiling-tracing/,Performance Tools Engineer - NPU / Profiling & Tracing,Full Time,,,,Administration & Operations,2026-12-15,2027-03-16,"NPU(AI ) . .
+
+• , NVIDIA Nsight . AI , , , . Responsibilities and Opportunities
+
+•
+
+•
+
+•
+
+• — , API, , , — , , ,
+
+• — , ring buffer, cycle , cache flush — — , context, , ,
+
+•
+
+• logger
+
+• , overrun
+
+•
+
+• context — PCIe
+
+• , trace (SIMD, ), CLI
+
+• — trace , , AI trace — , , , CI Key Qualifications, 5 , tracer, C/C++ Python —
+
+• , , DMA, (PMU) lock-free (ring buffer ) cycle Linux —
+
+• Ideal Qualifications NVIDIA Nsight, Intel VTune, AMD u Prof, Arm Streamline GPU
+
+• NPU , CUPTI, Vulkan
+
+• Open CL API Linux perf, ftrace, e BPF, LTTng Perfetto, Chrome Trace trace trace Py Torch Profiler AI RTOS bare-metal ARMv 8-A(Cortex-A) PCIe SIMD
+
+• Rebellions is committed to fostering a diverse and inclusive workplace. We are an equal opportunity employer and value diversity within our company. We do not discriminate based on personal identity. Applicants who would like to contact us regarding the accessibility of our website or who need special assistance or a reasonable accommodation for any part of the application or hiring process may contact us at: recruit@rebellions. ai.",https://rebellions.ai/careers/,https://kr.linkedin.com/company/rebellions-ai,Rebellions,https://rebellions.ai/wp-content/uploads/2025/08/logo-dark-bg.svg,Oil & Gas / Energy,,,https://rebellions.ai/,"3F, 6 Jeongjail-ro 156beon-gil, Bundang-gu, Seongnam",AI .,https://kr.linkedin.com/jobs/view/performance-tools-engineer-npu-profiling-tracing-at-rebellions-4502646193,2027-03-16,,Performance Tools Engineer - NPU / Profiling & Tracing,"NPU(AI ) . .
+• , NVIDIA Nsight . AI , , , . Responsibilities and Opportunities
+• 
+• 
+• 
+• — , API, , , — , , , 
+• — , ring buffer, cycle , cache flush — — , context, , , 
+• 
+• logger 
+• , overrun
+• 
+• context — PCIe 
+• , trace (SIMD, ), CLI 
+• — trace , , AI trace — , , , CI Key Qualifications, 5 , tracer, C/C++ Python — 
+• , , DMA, (PMU) lock-free (ring buffer ) cycle Linux — 
+• Ideal Qualifications NVIDIA Nsight, Intel VTune, AMD u Prof, Arm Streamline GPU
+• NPU , CUPTI, Vulkan
+• Open CL API Linux perf, ftrace, e BPF, LTTng Perfetto, Chrome Trace trace trace Py Torch Profiler AI RTOS bare-metal ARMv 8-A(Cortex-A) PCIe SIMD
+• Rebellions is committed to fostering a diverse and inclusive workplace. We are an equal opportunity employer and value diversity within our company. We do not discriminate based on personal identity. Applicants who would like to contact us regarding the accessibility of our website or who need special assistance or a reasonable accommodation for any part of the application or hiring process may contact us at: recruit@rebellions. ai.",deep_careers_page,en,"NPU(AI ) . . , NVIDIA Nsight . AI , , , . Responsibilities and Opportunities — , API, , , — , , , — , ring buffer, cycle , cache flush — — , context, , , logger , overrun context — PCIe , trace (SIMD, ), CLI — trace…"
