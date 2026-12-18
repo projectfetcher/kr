@@ -3229,3 +3229,66 @@ Moloco’s solutions reach over 200 countries and territories, and the company h
 
 Learn more at www.moloco.com.
 Phone: +49 3221 122490",https://kr.linkedin.com/jobs/view/machine-learning-engineer-technical-research-personnel-%EB%A8%B8%EC%8B%A0%EB%9F%AC%EB%8B%9D-%EC%97%94%EC%A7%80%EB%8B%88%EC%96%B4-%EC%A0%84%EB%AC%B8%EC%97%B0%EA%B5%AC%EC%9A%94%EC%9B%90-at-moloco-4053644706,2027-03-18,,Machine Learning Engineer-Technical Research Personnel ( -),"About Moloco: Moloco is an AI-native performance advertising company, bringing the power of AI advertising to the open internet. Founded in 2013 by machine learning engineers who had built AI advertising systems inside the world's largest technology companies, Moloco began from a shared mission: to build that same engine for the open internet. Today, Moloco is one company with two businesses, built on the same compound AI system. Moloco Adsis our AI-native performance advertising platform, helping mobile app marketers acquire, retain, and re-engage high-value users across the open internet. Moloco Commerce Mediais our AI-native retail media platform, enabling retailers and marketplaces to turn their platforms into thriving ad businesses. Both are powered by CARA (Compound Ad Recommendation Architecture), the AI system behind every Moloco product. At Moloco, we bring together those who've already solved hard problems and those with the drive to. Here, we work on some of the complex problems in AI advertising, at a scale and level of sophistication very few companies can offer. Come build what's next. About The Role We seek exceptional machine learning engineers to join us in building a state-of-the-art machine learning system. Moloco's ML system processes over 6 million bid requests per second at under 7 ms prediction latency, and our deep learning models power CTR/CVR prediction, ranking, and bid price optimization for live auction decisions at planet scale. Moloco is an engineering company founded by top-tier engineers, and machine learning is the core of Moloco's engineering systems. We understand the value of a strong engineering team and strive to hire only the best engineers. As a Machine Learning Engineer, you will contribute to the full machine learning lifecycle — from model development and experimentation to data pipeline maintenance and production deployment. This role is designed for engineers who have solid machine learning and software engineering fundamentals, can execute end-to-end tasks with increasing independence, and are eager to grow through hands-on work in one of the most technically demanding real-time ML environments in the industry. What You Will Do Develop and iterate on deep learning models for real-world prediction problems including CTR/CVR estimation and ranking, with guidance on modeling choices and objective function design. Build and maintain data pipelines for model training and serving using GCP products such as Dataflow, Big Query, Big Table, and open-source frameworks such as Apache Beam, Py Spark and Iceberg. Support production model serving, monitor model behavior in live environments, and contribute to debugging and improving model quality. Design and run offline experiments — define evaluation metrics, test hypotheses, and document findings to contribute to team-level modeling decisions. Collaborate with fellow Machine Learning Engineers, Applied Scientists, and Infrastructure engineers to deliver projects end-to-end within defined scopes. Grow your understanding of Moloco's Ad Tech domain — including auction mechanics, bidding systems, and advertising outcome modeling — and apply that context to your work. Basic Qualifications MS or Ph. D. degree in Computer Science or related technical field Working knowledge of core machine learning modeling concepts, including classification and regression model selection, loss function design, bias/variance trade-offs, calibration, and offline evaluation. Solid foundation in statistics and probability, including conditional probability, common distributions, maximum likelihood estimation, hypothesis testing, and basic A/B test interpretation. Experience building or contributing to data pipelines or model serving systems, with an understanding of the engineering trade-offs involved. Proficiency in at least one programming language such as Python, Java, or Go. Fluent English communication skills. Supporting Your Best Work and Your Best Life: Our benefits are designed to support our people in doing their best work and living well, at work and beyond. Benefits vary by country, employment type, and eligibility. Connect with a recruiter to learn more about benefits in your region. Moloco Values: Lead with Humility: Everyone’s voice is respected, valued, and heard. We win, lose, and learn together. Accountability and feedback are essential to our success. Uncapped Growth Mindset: We see all situations as opportunities to learn, grow, and improve as individuals and as an organization. We seek diverse perspectives, encourage curiosity, and promote experimentation to push the boundaries of what’s possible. Create Real Value: We pursue the most impactful opportunities with intensity and rigor. We take intelligent risks and make disciplined trade-offs to maintain deep focus. We help our customers win by delivering durable value. Go Further Together: We’re one team working towards one vision. We collaborate proactively and inclusively, involving the right people at the right time and in the right way. We strive to create a more equitable workplace. We won’t let each other fail. Additional Resources: Moloco Company Blog Moloco Leadership Moloco Newsroom AI Use in Interviews Our interview process is designed to get to know the real you. Unless a round specifically includes AI as part of what's being assessed, we ask that candidates engage without AI assistance. Please review our AI Use in Interviews Policy before your interview to understand what to expect. Failure to comply with this policy may impact your candidacy. Candidate Privacy Notice: Your privacy matters to us. By applying, you acknowledge that you’ve reviewed our Candidate Privacy Notice.",deep_careers_email,en,"About Moloco: Moloco is an AI-native performance advertising company, bringing the power of AI advertising to the open internet. Founded in 2013 by machine learning engineers who had built AI advertising systems inside…"
+cf6243e4cfb7d422,posted,2026-12-18T20:11:38.030006,17967,https://southkorea.mimusjobs.com/job/security-engineer/,Security Engineer (/ ),Full Time,,,,Information Technology,2026-12-07,2027-03-18,"[ ] . , . , . OCMP(One Core Multi Platform) . . 29 CM MUSINSA TECH[ ]IT Security “-”, “-” . , . IT Security “Vision( )” . , , , , Vision - .[ ]Security Engineering .
+
+• DB
+
+•
+
+• . , .
+
+• DB
+
+• Kubernetes
+
+•
+
+• . AWS IAM, SSM, Secrets Manager, KMS . Ia C . Zero-Credential Access
+
+•
+
+• . Terraform
+
+• Cloud Formation Ia C
+
+• .[ ] IAM
+
+• 8 (EC 2, ECS), Kubernetes(EKS), DB(Aurora
+
+• My SQL ) Python Go(Golang)
+
+• Ia C(Terraform
+
+• Cloud Formation) (KMS, Vault, Secrets Manager)
+
+• [ ]Zero Trust / Zero-Credential Access
+
+• Hashi Corp Vault AWS KMS, Azure Key Vault Cyber Ark Query Pie
+
+• ISO 27001/27701, ISMS-P, PCI-DSS [ ]() / ()() / / , , , , . , 1 . ( )[ ][ ] : : - 1 - 2 - - / . : [email protected][ ] . , . 3 , 100% . , ., .",1544-7199cs@musinsa.com,https://kr.linkedin.com/company/musinsacom,MUSINSA,https://corp.musinsa.com/ko/images/common/musinsa_logo_b.svg,,,,https://corp.musinsa.com/ko,,"2001 2005 , 2009 . ' ' . .
+
+ . ' ' 2018 , ' ' . 2020 ' ' '' .
+
+ No. 1 .
+
+- : https://www.musinsacareers.com/ko/home
+- : https://corp.musinsa.com/newsroom/press
+- : https://techblog.musinsa.com/",https://kr.linkedin.com/jobs/view/security-engineer-%EC%A0%91%EA%B7%BC%EC%A0%9C%EC%96%B4-%EC%95%94%ED%98%B8%ED%82%A4%EA%B4%80%EB%A6%AC-%EC%9A%B4%EC%98%81-at-musinsa-%EB%AC%B4%EC%8B%A0%EC%82%AC-4440650368,2027-03-18,,Security Engineer (/ ),"[ ] . , . , . OCMP(One Core Multi Platform) . . 29 CM MUSINSA TECH[ ]IT Security “-”, “-” . , . IT Security “Vision( )” . , , , , Vision - .[ ]Security Engineering .
+• DB
+• 
+• . , .
+• DB
+• Kubernetes 
+• 
+• . AWS IAM, SSM, Secrets Manager, KMS . Ia C . Zero-Credential Access 
+• 
+• . Terraform
+• Cloud Formation Ia C 
+• .[ ] IAM 
+• 8 (EC 2, ECS), Kubernetes(EKS), DB(Aurora
+• My SQL ) Python Go(Golang) 
+• Ia C(Terraform
+• Cloud Formation) (KMS, Vault, Secrets Manager) 
+• [ ]Zero Trust / Zero-Credential Access 
+• Hashi Corp Vault AWS KMS, Azure Key Vault Cyber Ark Query Pie 
+• ISO 27001/27701, ISMS-P, PCI-DSS [ ]() / ()() / / , , , , . , 1 . ( )[ ][ ] : : - 1 - 2 - - / . : [email protected][ ] . , . 3 , 100% . , ., .",deep_site_email,en,"[ ] . , . , . OCMP(One Core Multi Platform) . . 29 CM MUSINSA TECH[ ]IT Security “-”, “-” . , . IT Security “Vision( )” . , , , , Vision .[ ]Security Engineering . DB . , . DB Kubernetes . AWS IAM, SSM, Secrets…"
