@@ -12731,3 +12731,149 @@ c8677903ff3537b2,posted,2026-12-23T21:14:29.995978,39199,https://southkorea.mimu
 The Maison has several areas of expression. From jewelry to high jewelry, from watchmaking to fragrances and leather goods and accessories, Cartier's creations symbolize the convergence between exceptional craftsmanship and a timeless signature. 
 
 Santos de Cartier and Tank watches, Trinity ring, Love and Juste un Clou bracelets, Panthère de Cartier and Ballon Bleu designs are all born from a unique vision and a singular style.",https://kr.linkedin.com/jobs/view/cartier-galleria-seoul-sales-associate-at-cartier-4452976675,2027-03-23,,[Cartier] Galleria Seoul - Sales Associate,"Sales Associate (BTQ : Galleria Seoul)Your Mission As a Sales Associate (aka Cartier Ambassador), you have to achieve sales in line with the ambitions of the Manufacture and ensure that every Customer has an exceptional and unique experience in your Boutique, by providing the highest standards of Service. HOW WILL YOU MAKE AN IMPACT? Sales & turnover To achieve the Boutique monthly and annual sales turnover, in line with Maison Commercial and sales Strategy Customer Service Excellence To represent the highest standards and promote Maison’ name and image inside and outside the Boutique To “WOW” your Customer with an unexpected, audacious and incredible experience! To ensure a constantly perfect personal appearance To welcome the Customer, in the Boutique, over the phone by e-mail or mail, according to Maison’ guidance and standards To gain qualitative Customer data and improve the Boutique Customer portfolio To develop Customer loyalty through excellent Service and Treatment Visual Merchandising To respect and ensure the highest standards of the displays and furnishing in line with the Manufacture guidance To ensure a constant Boutique cleanliness and tidiness Boutique Operations To take part actively in Team meetings, contest, events, annual inventory counts and all daily operations as required To assist fellow Ambassadors during a sale such as with customer service, gift-wrapping, conveying pieces from the stock To perform any selectivity entrusted task by the Boutique Manager or Assistant Boutique Manager such as re-stocking, display maintenance, sales accessories follow-up and maintenance To respect, apply and promote Security rules and mindset To report key information to Maison’ knowledge of information systems HOW WILL YOU EXPERIENCE SUCCESS WITH US? Min. AAS () or Bachelor's () degree holder preferred Strong Achievement, Curiosity, Hardworking nature and Empathy First professional experience preferably gained in Retail At least experienced 2 years in luxury & high-end field One local language(Korean), and ideally be able to speak in Chinese & English would be perfect An organized person with an excellent attention to detail and high Customer Treatment standards A team player with excellent interpersonal skills and multi-tasking ability A touch of Audacious and Incredible Computer Literate Knowledge of Product (Luxury Goods).",fallback_website,en,"Sales Associate (BTQ : Galleria Seoul)Your Mission As a Sales Associate (aka Cartier Ambassador), you have to achieve sales in line with the ambitions of the Manufacture and ensure that every Customer has an…"
+d5992f4f452a07f4,failed|wp_post_failed,2026-12-23T21:18:15.690187,,,,Full-time,Master's Degree,3 - 5 Years,,Information Technology,2026-05-13,2027-03-23,"[(MOVENSYS) ] MIT , .
+
+•
+
+• 2
+
+• . ,
+
+•
+
+• . AI Physical AI , NVIDIA GTC . ,
+
+• . .[ ] (WMX) , Skylla AMR (Mo Ma) . Skylla R&D . Skylla , . (MVSK) MVSK R&D , Skylla . , , R&D , .[]
+
+• Skylla R&D Skylla (Mo Ma , )
+
+• Mo Ma AMR (Li DAR, , IMU, )
+
+• , , ( )
+
+• , ,
+
+• Linux ROS 2 ( )
+
+• SI ( )
+
+• []
+
+• , AMR/AGV 3
+
+• C++ , Python
+
+• , , , Linux
+
+• ROS 2
+
+• Git, ,
+
+•
+
+• []
+
+•
+
+• (: Nav 2, Move It 2), SLAM,
+
+•
+
+• , Ether CAT, Linux
+
+•
+
+• ------------------------------------------------------------------------------------------------------------------------------[About MOVENSYS]MOVENSYS is a global technology company driving innovation in robotics, semiconductors, secondary batteries, and smart manufacturing. Our work is built on soft motion control technology that began as an MIT research project. With our in-house high-performance motion control technology and robotics solutions, we help customers raise productivity and sharpen their competitive edge. From our headquarters in Korea, we are expanding our business in global markets including the United States, Japan, and China. We are also developing core technologies for Physical AI, enabling AI to operate precisely and reliably in the real world. Our technology has earned recognition on the global stage, including at NVIDIA GTC. Through continuous R&D and innovation, we are setting the standards for the industries of the future and growing into a world-class provider of motion control and robotics solutions. We look forward to meeting people who want to grow with us and with the technologies shaping the future of industry.[About the Role]MOVENSYS develops WMX, a software-based motion control solution. Through our Skylla team in Boston, we also develop autonomy software for mobile robots, including an AMR navigation stack and a mobile manipulator (Mo Ma) controller. We are hiring a Robotics Software Engineer in Korea to join the Skylla R&D team. You will work in the Skylla codebase alongside our Boston engineers and bring that software to life on our Korean customers' robots. You will be employed by MOVENSYS Korea (MVSK) and report to the MVSK R&D Director, while aligning on development work and technical direction with the Skylla team in Boston. You will be part of a global R&D team spanning Boston, Tokyo, and Bundang, with regular working hours that overlap with Boston.[Responsibilities]
+
+• Develop and maintain features in the Skylla codebase (Mo Ma controller and navigation) as a member of the Skylla R&D team
+
+• Develop device drivers and integrate sensors (Li DAR, cameras, IMUs, encoders) for customer-built Mo Mas and AMRs
+
+• Calibrate, tune, and improve the performance of navigation and motion, including manipulation where applicable
+
+• Participate in design discussions, code reviews, and testing with the Boston team
+
+• Reproduce and resolve field issues in Linux and ROS 2 environments, from log analysis to code fixes
+
+• Provide technical support to customers and system integrators in Korea, including on-site debugging when needed
+
+• Channel customer requirements and field findings into the team's development priorities[Qualifications]
+
+• 3+ years of software development experience with mobile manipulators, AMRs/AGVs, or comparable robotic systems
+
+• Strong C++ skills in a production codebase, plus working proficiency in Python
+
+• Extensive hands-on Linux experience, including building, configuring, debugging, and troubleshooting on real systems
+
+• Development experience with ROS 2
+
+• Experience with team-based development practices, including Git, code review, and testing
+
+• Conversational English skills sufficient for day-to-day collaboration with the Boston team
+
+• Ability to communicate directly with customers and debug problems on site[Preferred Qualifications]
+
+• Experience with both mobile bases and manipulators
+
+• Experience with navigation or manipulation stacks (e. g., Nav 2, Move It 2), SLAM, or sensor fusion
+
+• Experience with device driver development or hardware bring-up
+
+• Background in motion control, Ether CAT, or real-time Linux
+
+• Experience deploying robots in semiconductor or other manufacturing environments
+
+• Experience working on a team distributed across multiple time zones",https://www.movensys.com/en/careers/careers,https://kr.linkedin.com/company/movensys,MOVENSYS,https://www.movensys.com/en/theme/responsive_softmotion/include/img/footer_logo.png,Information Technology,,,https://www.movensys.com/en,"8F Joy City Tower, 25 Hwangsaeul-ro 258 beon-gil, Bundang-gu, Seongnam","MOVENSYS is a motion control platform provider!
+
+MOVENSYS, Inc. was originally known as Soft Servo Group and Soft Motions & Robotics of which the name was changed on March 22, 2021. MOVENSYS is an automation solution provider within the motion control markets of Semiconductor equipment as well as other electronic equipment. 
+
+MOVENSYS focuses on open platform automation systems based on Real-Time OS technology with in-house software-based motion control with award-leading WMX3 software. We also provide a total motion control solution that includes servo drive, stepping motor, Industrial PC, and I/O. 
+
+Soft Servo Group was originally founded in 1998 in the suburbs of Boston by a research team from the Massachusetts Institute of Technology. Since then, we have provided high-end motion control solutions at a low cost, blending state-of-the-art software and control technology. Our core technology, ""Soft Motion,"" is a unique software technology that enables high-speed synchronous and simultaneous control of multiple industrial devices with just one PC. No dedicated hardware nor specialized board is needed. In the control field of the IoT era, PCs are taking over dedicated FA equipment. The industry is moving closer to our vision of ""Soft Motion.""
+Phone: +82-31-895-5066",https://kr.linkedin.com/jobs/view/%EC%97%B0%EA%B5%AC%EA%B0%9C%EB%B0%9C-%EC%97%94%EC%A7%80%EB%8B%88%EC%96%B4-at-movensys-4504667772,2027-03-23,,,"[(MOVENSYS) ] MIT , .
+• 
+• 2
+• . , 
+• 
+• . AI Physical AI , NVIDIA GTC . , 
+• . .[ ] (WMX) , Skylla AMR (Mo Ma) . Skylla R&D . Skylla , . (MVSK) MVSK R&D , Skylla . , , R&D , .[]
+• Skylla R&D Skylla (Mo Ma , ) 
+• Mo Ma AMR (Li DAR, , IMU, ) 
+• , , ( )
+• , , 
+• Linux ROS 2 ( )
+• SI ( )
+• []
+• , AMR/AGV 3 
+• C++ , Python 
+• , , , Linux 
+• ROS 2 
+• Git, , 
+• 
+• []
+• 
+• (: Nav 2, Move It 2), SLAM, 
+• 
+• , Ether CAT, Linux 
+• 
+• ------------------------------------------------------------------------------------------------------------------------------[About MOVENSYS]MOVENSYS is a global technology company driving innovation in robotics, semiconductors, secondary batteries, and smart manufacturing. Our work is built on soft motion control technology that began as an MIT research project. With our in-house high-performance motion control technology and robotics solutions, we help customers raise productivity and sharpen their competitive edge. From our headquarters in Korea, we are expanding our business in global markets including the United States, Japan, and China. We are also developing core technologies for Physical AI, enabling AI to operate precisely and reliably in the real world. Our technology has earned recognition on the global stage, including at NVIDIA GTC. Through continuous R&D and innovation, we are setting the standards for the industries of the future and growing into a world-class provider of motion control and robotics solutions. We look forward to meeting people who want to grow with us and with the technologies shaping the future of industry.[About the Role]MOVENSYS develops WMX, a software-based motion control solution. Through our Skylla team in Boston, we also develop autonomy software for mobile robots, including an AMR navigation stack and a mobile manipulator (Mo Ma) controller. We are hiring a Robotics Software Engineer in Korea to join the Skylla R&D team. You will work in the Skylla codebase alongside our Boston engineers and bring that software to life on our Korean customers' robots. You will be employed by MOVENSYS Korea (MVSK) and report to the MVSK R&D Director, while aligning on development work and technical direction with the Skylla team in Boston. You will be part of a global R&D team spanning Boston, Tokyo, and Bundang, with regular working hours that overlap with Boston.[Responsibilities]
+• Develop and maintain features in the Skylla codebase (Mo Ma controller and navigation) as a member of the Skylla R&D team
+• Develop device drivers and integrate sensors (Li DAR, cameras, IMUs, encoders) for customer-built Mo Mas and AMRs
+• Calibrate, tune, and improve the performance of navigation and motion, including manipulation where applicable
+• Participate in design discussions, code reviews, and testing with the Boston team
+• Reproduce and resolve field issues in Linux and ROS 2 environments, from log analysis to code fixes
+• Provide technical support to customers and system integrators in Korea, including on-site debugging when needed
+• Channel customer requirements and field findings into the team's development priorities[Qualifications]
+• 3+ years of software development experience with mobile manipulators, AMRs/AGVs, or comparable robotic systems
+• Strong C++ skills in a production codebase, plus working proficiency in Python
+• Extensive hands-on Linux experience, including building, configuring, debugging, and troubleshooting on real systems
+• Development experience with ROS 2
+• Experience with team-based development practices, including Git, code review, and testing
+• Conversational English skills sufficient for day-to-day collaboration with the Boston team
+• Ability to communicate directly with customers and debug problems on site[Preferred Qualifications]
+• Experience with both mobile bases and manipulators
+• Experience with navigation or manipulation stacks (e. g., Nav 2, Move It 2), SLAM, or sensor fusion
+• Experience with device driver development or hardware bring-up
+• Background in motion control, Ether CAT, or real-time Linux
+• Experience deploying robots in semiconductor or other manufacturing environments
+• Experience working on a team distributed across multiple time zones",deep_careers_page,en,"[(MOVENSYS) ] MIT , . 2 . , . AI Physical AI , NVIDIA GTC . , . .[ ] (WMX) , Skylla AMR (Mo Ma) . Skylla R&D . Skylla , . (MVSK) MVSK R&D , Skylla . , , R&D , .[] Skylla R&D Skylla (Mo Ma , ) Mo Ma AMR (Li DAR, , IMU…"
