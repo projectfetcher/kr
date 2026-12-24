@@ -1,4 +1,14 @@
 Job Title,Job Type,Job Qualifications,Job Experience,Job Location,Job Field,Date Posted,Deadline,Job Description,Application,Company URL,Company Name,Company Logo,Company Industry,Company Founded,Company Type,Company Website,Company Address,Company Details,Job URL,Estimated Deadline,Salary Range
+"Director, Operations",Full-time,Bachelor's Degree,10+ Years,",",Fuel Cell Manufacturing,2026-12-08,2027-03-24,"Job Description: Director - Operations Bloom Energy faces an unprecedented opportunity to change the world and the way energy is generated and delivered. Our mission is to make clean, reliable energy affordable globally. We are looking for a Director Operations to join its highperforming team in Korea. This role is ideal for a seasoned, customercentric professional who is passionate about driving operational excellence, strengthening strategic customer relationships, and delivering longterm value in one of the world’s most innovative clean energy technologies. As a Director Operations within the service organization, you will provide strategic oversight and governance for Long Term Service Agreements (LTSAs), ensuring optimal contract performance, customer satisfaction, and commercial outcomes. You will be responsible for leading maintenance planning, coordinating major service activities, ensuring operational readiness, and driving continuous performance improvement across your assigned customer portfolio. This role plays a critical part in Bloom Energy’s service business and will be measured on customer relationship strength, contract performance excellence, financial delivery, and the ability to drive longterm customer success. You will collaborate extensively with crossfunctional teams—field service, engineering, supply chain, commercial, and global service leadership—to ensure seamless execution and customer alignment. This position is based in Korea and reports directly to the Senior Director, APAC Services. Job Responsibilities Own the regional customer service strategy and full lifecycle performance of the LTSA portfolio, ensuring operational, technical, commercial, and financial excellence. Serve as the executive relationship owner for key customers, leading governance forums, strategic business reviews, critical escalations, and multiyear service planning. Establish portfolio governance for contractual KPIs, SLAs, and performance commitments; anticipate enterprise risks and sponsor crossfunctional improvement and valuecreation programs. Set standards for contract administration, controls, documentation, compliance, and audit readiness in alignment with global service requirements. Direct site and portfolio performance across uptime, reliability, maintenance strategy, outage planning, resource capacity, and longrange operational forecasting. Deliver executivelevel portfolio, financial, and risk reporting; partner with Global Services (US HQ) to convert insights into decisions, investments, and corrective actions. Provide leadership to Field Service teams and functional partners, establishing clear priorities for site readiness, major service events, escalations, and resolution of complex operational or technical issues. Lead service strategy for LTSA renewals and commercial negotiations, defining risk positions, operating assumptions, value propositions, and execution feasibility. Act as the executive escalation leader for significant customer or contractual issues, negotiating scope changes, commercial resolutions, and sustainable longterm outcomes. Own portfolio financial performance and operating cadence, improving profitability, forecast accuracy, cost productivity, and resource allocation through disciplined business management. Sponsor datadriven reliability and rootcause programs that eliminate systemic issues, institutionalize corrective actions, and improve fleet performance. Build regional organizational capability through talent development, succession planning, leadership coaching, and scalable service processes; represent the region in global strategic initiatives. Education & Experience Bachelor's degree with 12+ years of progressive experience in power generation, energy services, or a related industrial sector. 10+ years of experience with power plant, generator, or comparable complex industrial technologies. Demonstrated directorlevel leadership experience, including leading managers or multidisciplinary teams. Advanced business, financial, analytical, and datadriven decisionmaking skills. Executive communication, negotiation, and stakeholder management capabilities. Proven ability to lead across functions and geographies in a matrixed organization. Fluent in English; Korean language capability strongly preferred. Deep experience with contract governance, commercial frameworks, and executive customer management. International and regional operations leadership experience preferred. Desired Characteristics Experience with SOFC and SOEC technologies preferred. Strong technical, commercial, and strategic acumen. Executive leadership background in power generation or energy services. Demonstrated P&L ownership, financial planning, and business modeling capability. Ability to design, scale, and govern regional service programs and operating models. Deep expertise in longterm service agreements and lifecycle service economics. Strong judgment in complex problem solving, risk management, and executive escalation leadership. Executive customerfacing, sales, or commercial leadership experience. Track record of leading organizational change, talent development, and continuous improvement. High proficiency with digital service platforms, analytics, and executive reporting technologies. Note: Relocation Assistance Provided: No.",http://www.bloomenergy.com/careers,https://www.linkedin.com/company/bloom-energy,Bloom Energy,https://media.licdn.com/dms/image/v2/D560BAQHuSQelTt2h_w/company-logo_200_200/B56ZwRVRAkJEAI-/0/1769817313585/bloom_energy_logo?e=2147483647&v=beta&t=4jvMD5UO9ga3O_qR16VF8gO_WgbOPCgZKrUwpLS5RbE,Fuel Cell Manufacturing,2001,Public Company,http://www.bloomenergy.com,"San Jose, California","Bloom Energy empowers businesses and communities to responsibly take charge of their energy. The company’s leading solid-oxide platform for distributed generation of electricity and hydrogen is changing the future of energy. Fortune 100 companies around the world turn to Bloom Energy as a trusted partner to deliver lower carbon energy today and a net-zero future. Some of the largest companies in the world trust Bloom Energy to provide their businesses with clean, reliable and resilient energy. Bloom’s customers include global leaders in manufacturing, data centers, healthcare, retail, higher education, utilities, and other industries.
+
+The Bloom Energy Server is a distributed electric power solution built for the digital age and capable of delivering highly reliable, uninterrupted, 24x7 constant power that is also clean and sustainable. Bloom’s unique on-site power generation systems are among the most efficient on the planet, providing significantly reduced operating costs and producing dramatically lower greenhouse gas emissions. By generating power where it is consumed, Bloom Energy offers increased electrical reliability and improved energy security, providing a clear path to energy independence.
+
+Bloom Energy is headquartered in San Jose, California with offices globally and is looking to grow its dynamic team. Stay up to date with Bloom Energy through our social channels below:
+
+Subscribe to our YouTube channel: http://www.youtube.com/bloomenergy 
+Follow us on Instagram: @bloomenergy
+Follow us on Twitter: https://twitter.com/Bloom_Energy 
+Like us on Facebook: https://www.facebook.com/bloomenergy",https://kr.linkedin.com/jobs/view/director-operations-at-bloom-energy-4489680093,2027-03-24,
 [HW] SoC Physical Design Engineer,Full-time,Bachelor's Degree,6 - 10 Years,,Engineering,2026-12-17,2027-03-24,"Frontier of On-device AI Semiconductorsfor Everyone, Everywhere About Deep X Co., Ltd. DEEPX is a forward-thinking Series D startup architecting the infrastructure for the Physical AI era. By delivering the world’s most energy-efficient NPU technology, we are solving the critical power and heat challenges of Generative AI to bring super-intelligence to every device, everywhere. Our global leadership is validated by our record-breaking recognition as a multi-year CES Innovation Award honoree (2024 & 2026) and being named the 2024 Frost & Sullivan Company of the Year in the NPU sector. With an enterprise value approaching 1 trillion KRW, DEEPX offers a unique pre-IPOopportunity to join a market leader defining the new industry standard for the $70 B AI semiconductor market. We are currently scaling toward mass production of our flagship DX-M 1 (Samsung 5 nm) with over 50 global projects scheduled, while engineering next-generation 2 nm solutions to support 100 B parameter Large Language Models (LLM) at the edge. Link If you want to be part of world-class innovation? Please talk with us.Explore our journey: The DEEPX White Paper Link Responsibilities Perform RTL-to-GDSII Physical Design (Synthesis, Place & Route, Timing Closure) Conduct low-power design and power optimization Run physical verification (DRC, LVS, ERC, etc.) and signal integrity checks (SI, IR Drop, EM analysis) Optimize PPA (Power, Performance, Area)Develop and automate Physical Design flows for advanced process technologies Qualifications Bachelor’s degree or higher in Electrical Engineering, Computer Engineering, or related field 10+ years of experience in ASIC Physical Design (relevant project experience for new graduates will be considered) Proficiency with EDA tools such as Synopsys or Cadence (Design Compiler, ICC 2, Innovus, etc.) Understanding of STA (Static Timing Analysis) and Low Power Design Methodologies In-depth knowledge of DFM (Design For Manufacturing) rules and its application in physical design Strong communication and problem-solving skills Preferred Qualifications Hands-on experience with 7 nm or below advanced process technologies Experience in high-performance or low-power chip design Familiarity with scripting languages (Python, Perl, TCL, etc.) for automation Tape-out experience Motivation to work in a startup environment and experience with global collaboration Recruitment Process Application Review - (Phone Interview) - Technical Interview - Organizational Culture Fit Interview - CEO Interview - Reference Check / Compensation Discussion The recruitment process may vary depending on the position and application content. Candidates with less than 3 years of experience are required to submit their academic transcripts. Employment Type Full-time (3-month probationary period with 100% compensation)Working Hours Monday to Friday, 9: 00 AM – 6: 00 PM (Lunch break: 12: 00 PM – 1: 00 PM)Notes If any false information is found in the application or onboarding documents, the job offer may be withdrawn even after confirmation. A 3-month probationary period applies after joining, with no reduction in salary or benefits. Benefits ( , , , ) + & , , 1 ( ) , , / .",https://deepx.ai,https://kr.linkedin.com/company/deepx-corp,DEEPX,https://media.licdn.com/dms/image/v2/D560BAQF7beGU-g_BCQ/company-logo_200_200/company-logo_200_200/0/1707883868326/deepx_corp_logo?e=2147483647&v=beta&t=G-1X9eqwODcxJmHhqSPm9a-T7MuNWC0XR4sIm0TpP_Y,,,,https://deepx.ai/,,"DEEPX is a global leader in on-device AI, specializing in the development of AI semiconductors that bring intelligence to every electronic device.
 
 Our cutting-edge AI chip product line is set to revolutionize industries like robotics, smart cities, surveillance, and more by optimizing performance, reducing power consumption, and enhancing cost efficiency for on-device AI operations.
@@ -4782,118 +4792,3 @@ Together, with our industry partners and clients, and our global team of consult
 
 ---",https://kr.linkedin.com/jobs/view/structural-engineer-at-atkinsr%C3%A9alis-4500242915,2027-03-19,
 VFX Coordinator,Full-time,,1 - 2 Years,,Entertainment Providers,2026-12-02,2027-03-19,"Eyeline is a global creative studio partnering with storytellers to turn their ambitions into stunning reality. By blending filmmaking with breakthrough technologies, we unlock bold, cinematic visions at scale. Our three pillars — Studios, Production, and Innovation — form the creative spine of Eyeline, guiding how we think, work, and show up in every frame. As a VFX Coordinator, you will be an integral part in shaping the success of our shows, working alongside senior production staff and artists to ensure the seamless tracking and delivery of shots according to established targets and milestones. Key Responsibilities Ensure efficient project execution by coordinating tasks and meeting project milestones, on one or more projects Organizes dailies, rounds, and project meetings Ensures Shot Grid statuses, task assignments, and project scope is continually maintained Coordinate and package shot deliveries, including submission documentation Documentation and report preparation; tasks tracked and managed Communicate any schedule changes promptly and effectively to relevant stakeholders to ensure a harmonized project timeline. Pave the way for quality excellence by establishing robust quality control processes and orchestrating seamless project closures. Qualifications 2+ years of experience in the VFX or media production related field Highly organized with a proven track record in scheduling and task management Excellent communication skills in English and Korean Understanding of VFX terminologies and processes Familiarity with Shot Grid Intermediate knowledge of Excel At Netflix, we believe inclusion unlocks our ability to innovate and be creative. We strive to provide an inclusive, meaningful interview experience for all candidates. To request an accommodation or adjustment for a disability or any other reason during the hiring process, please contact your recruiting partner. We are an equal opportunity employer and celebrate diversity, recognizing that it builds stronger teams. We approach diversity and inclusion seriously and thoughtfully. We do not discriminate on the basis of race, religion, color, ancestry, national origin, caste, sex, sexual orientation, gender, gender identity or expression, age, disability, medical condition, pregnancy, genetic makeup, marital status, or military service. Eyeline , . . . VFX . , Shot Grid , , Submission documentation ; VFX 2 , VFX Shot Grid About Us ( )Eyeline , . , . VFX, Studios, Labs Eyeline , , . Eyeline , . , . , . Netflix Investment – Eyeline ( )Netflix Eyeline , , , (VFX) . Netflix , Eyeline . Come as you are ( ) , . . Eyeline . .",http://www.eyelinestudios.com,https://www.linkedin.com/company/eyelinestudios,Eyeline,http://www.eyelinestudios.com/apple-touch-icon.png,Entertainment Providers,1989,Privately Held,http://www.eyelinestudios.com/,,"We are a full-service global creative studio that helps creatives turn their ambitions into stunning reality. We blend the heart and time-honored craft of filmmaking with the new forms of technology to unlock bold, cinematic visions at scale.",https://kr.linkedin.com/jobs/view/vfx-coordinator-at-eyeline-4422636501,2027-03-19,
-SoC/ASIC (FE/BE/PE),Full-time,,,,Information Technology,2026-12-09,2027-03-19,"() So C/ASIC . 2014 . , . ( 63, 2025 131 )www. unosilicon. com (: 3~7 / / ) Front-End Design / Verification (0)[].
-
-• RTL Logic Synthesis
-
-• Simulation/Testbench (Formal Verification, UVM)
-
-• Timing Constraint, STA Lint
-
-• Low Power Design DFT
-
-• (SCAN/BIST/BIRA/ATPG)[]
-
-• Front-End Design/Verification 3
-
-• System Verilog Testbench UVM
-
-• STA
-
-• (Design Compiler, Genus ) []
-
-• UPF/CPF
-
-• Power-aware simulation
-
-• UPF-RTL ,
-
-• DFT /, , MBIST/BIRA DFT Back-End Design (0)[]
-
-• ASIC Physical Design P&R (Block/Chip/Hierarchical, Low Power)
-
-• Power/IR Drop Physical Verification
-
-• STA, RC Extraction DFM/ Rule
-
-• Mask Database (Tcl/Python)[]
-
-• Back-End Design 3
-
-• Floorplan/Place/CTS/Route/SI P&R Flow
-
-• Power, IR drop, EM
-
-• Rule
-
-• Timing path/constraint , Layout RC parameter []
-
-• Mask shop DB(Job Deck View )
-
-• (Tcl/Python ) Product Engineering (0)[]
-
-• PDK/DK MPW/Version
-
-• Wafer/
-
-• // Device Characterization
-
-• /Foundry/Test []
-
-• Product/Test Engineering 3
-
-• ~~
-
-• So C/ASIC PDK
-
-•
-
-•
-
-• ( )[]
-
-• So C/ASIC failure mode
-
-• Wafer sort/Final test flow
-
-• :
-
-• :
-
-• :
-
-• : , ,
-
-• : , , , 4
-
-• : , , , /, , , ,
-
-• :
-
-• ,
-
-• , , ,
-
-• : , , Refresh ,
-
-• , ,
-
-•
-
-• : , , ,
-
-• : , , 1 2 ()
-
-• : ~
-
-• :
-
-• (FE/BE/PE) .
-
-• : qnrmfj@unosilicon. com .",qnrmfj@unosilicon.com,https://kr.linkedin.com/company/unosilicon,UNO Silicon,https://www.unosilicon.com/public/img/logo/logo_f.png,Manufacturing,,,https://www.unosilicon.com/,"610, Building B, Seongnam Global Convergence Center, 46 Dalaenae-ro, Sujeong-gu, Seongnam","(UNO Silicon) DB HiTek GlobalFoundries , ASIC .
-
-2014 FinFET 500 . RTL-to-GDS , Full-Custom , SoC IP , .
-
-, , , AI, IoT, , , .
-
- : sol@unosilicon.com",https://kr.linkedin.com/jobs/view/soc-asic-%EA%B2%BD%EB%A0%A5-%EC%97%94%EC%A7%80%EB%8B%88%EC%96%B4-fe-be-pe-at-uno-silicon-4502328415,2027-03-19,
