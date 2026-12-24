@@ -14973,3 +14973,75 @@ Through innovation, strategic collaborations, and a global perspective, DEEPX is
 Join us in shaping the future of AI technology! Apply now and be part of our exciting vision!
 
 Career Page: https://deepx.ai/career/",https://kr.linkedin.com/jobs/view/hw-high-speed-interface-si-pi-engineer-at-deepx-4437988680,2027-03-24,,[HW] High-Speed Interface SI/PI Engineer,"Frontier of On-device AI Semiconductorsfor Everyone, Everywhere About Deep X Co., Ltd. DEEPX is a forward-thinking Series D startup architecting the infrastructure for the Physical AI era. By delivering the world’s most energy-efficient NPU technology, we are solving the critical power and heat challenges of Generative AI to bring super-intelligence to every device, everywhere. Our global leadership is validated by our record-breaking recognition as a multi-year CES Innovation Award honoree (2024 & 2026) and being named the 2024 Frost & Sullivan Company of the Year in the NPU sector. With an enterprise value approaching 1 trillion KRW, DEEPX offers a unique pre-IPOopportunity to join a market leader defining the new industry standard for the $70 B AI semiconductor market. We are currently scaling toward mass production of our flagship DX-M 1 (Samsung 5 nm) with over 50 global projects scheduled, while engineering next-generation 2 nm solutions to support 100 B parameter Large Language Models (LLM) at the edge. Link If you want to be part of world-class innovation? Please talk with us.Explore our journey: The DEEPX White Paper Link Role Overview As an SI/PI Engineer at Deep X, you will be responsible for ensuring the electrical integrity of our cutting-edge AI chip environments. You will focus on the analysis and optimization of high-speed interfaces and robust Power Delivery Networks (PDN) across the entire hardware ecosystem—from Silicon and Package to the System Board. Your critical mission will be ensuring our NPU solutions maintain peak performance, signal fidelity, and rock-solid power stability under extreme computational loads and sudden switching events. ResponsibilitiesPDN & Power Integrity Analysis: Perform comprehensive PDN analysis including DC/AC frequency-domain analysis (Target Impedance profiling) and time-domain transient simulations to guarantee stable power delivery from the VRM to the die.NPU Transient Power Management: Analyze and mitigate inrush current and severe $di/dt$ noise caused by the simultaneous switching of massive digital blocks (e. g., MAC arrays) in NPU architectures. Establish and optimize on-die, package, and board-level decoupling capacitor (Decap) strategies to prevent Dynamic Voltage Drop (DVD) and Ground Bounce.SI Modeling & Simulation: Perform comprehensive Signal Integrity (SI) simulations for high-speed interfaces (LPDDR 4/5, PCIe Gen 4/5, MIPI, etc.), ensuring optimal eye diagrams and jitter margins.System-Level Co-Simulation: Conduct Chip-Package-Board (CPB) co-simulations using CPM (Chip Power Model) or equivalent methodologies to evaluate and mitigate cross-talk, EMI/EMC issues, thermal-electrical coupling, and IR drop.Design Optimization: Establish design guides for PCB/Package stack-ups, high-speed routing, and optimal Decap placement (using optimization tools) to meet strict noise and jitter budgets.Validation & Correlation: Collaborate with the hardware team to perform lab measurements (using Oscilloscopes, VNA, TDR, and active probes) and correlate physical data with simulation results. Qualifications Bachelor’s degree in Electrical Engineering, Electronic Engineering, or a related technical field. 5 + years of hands-on experience in SI/PI analysis for high-speed digital and high-power IC designs. In-depth knowledge of transmission line theory, S-parameters, PDN concepts, and power supply noise (SSN, DVD). Proficiency in industry-standard simulation tools including Ansys (SIwave, HFSS, Red Hawk for CPM integration), Cadence Sigrity (Power SI, Power DC, Optimize PI), or Keysight (ADS, PIPro). Experience with SPICE-level transient simulations is highly preferred. Ability to use high-frequency measurement equipment to validate signal quality and power stability (e. g., measuring PDN impedance and transient droop). Preferred Qualifications Master’s or Ph. D. with a focus on Electromagnetics, Power Electronics, or High-Speed Circuit Design.NPU/GPU Power Design: Direct experience resolving extreme transient power challenges in highly parallel computing architectures like NPUs, GPUs, or high-end So Cs.Specific Protocol Expertise: Experience with LPDDR 5 x or PCIe Gen 5/6 interface design and verification.Packaging Knowledge: Understanding of advanced packaging technologies (Flip-chip, 2. 5 D/3 D IC, Si P) and their impact on signal and power integrity.Scripting Skills: Proficiency in Python or MATLAB for automation of simulation workflows and data post-processing.Communication: Strong problem-solving skills and the ability to communicate technical concepts clearly across multi-functional teams (So C Design, Package, and System). Recruitment Process Application Review - (Phone Interview) - Technical Interview - Organizational Culture Fit Interview - CEO Interview - Reference Check / Compensation Discussion The recruitment process may vary depending on the position and application content. Candidates with less than 3 years of experience are required to submit their academic transcripts. Employment Type Full-time (3-month probationary period with 100% compensation)Working Hours Monday to Friday, 9: 00 AM – 6: 00 PM (Lunch break: 12: 00 PM – 1: 00 PM)Notes If any false information is found in the application or onboarding documents, the job offer may be withdrawn even after confirmation. A 3-month probationary period applies after joining, with no reduction in salary or benefits. Benefits ( , , , ) + & , , 1 ( ) , , / .",fallback_website,en,"Frontier of On-device AI Semiconductorsfor Everyone, Everywhere About Deep X Co., Ltd. DEEPX is a forward-thinking Series D startup architecting the infrastructure for the Physical AI era. By delivering the world’s…"
+2871d835432999be,failed|wp_post_failed,2026-12-24T10:43:07.747835,,,Product Engineer (Partner Ads & Growth),Full-time,Professional Certification,,,Information Technology,2026-12-17,2027-03-24,"[ ] . , . , . OCMP(One Core Multi Platform) . . 29 CM MUSINSA TECH[Product Engineer ]AI , . .
+
+•
+
+• Product Engineer(PE) . PE AI , . PE , . . , PM . PE . . AI , . PM
+
+• . , .[ ] , Affiliate, . , .
+
+•
+
+• . .
+
+•
+
+•
+
+• , , ,
+
+• , . . , . . , AI .[ ] Affiliate Java
+
+• Kotlin, Spring, JPA . , , ,
+
+• . e CPM, CTR, CVR . budget pacing . CPC, CPM, CPA , . Affiliate , ,
+
+• . AWS Kafka, Redis, Kubernetes . , , ., . PM
+
+• , , . AI
+
+•
+
+•
+
+•
+
+• , AI .[ ]Java Kotlin Spring 5 , , ,
+
+•
+
+• , e CPM ,
+
+• , budget pacing,
+
+• (EDA) , , , , , , , AI (Codex, Claude Code ) , [ ]Java/Kotlin Spring JPAMy SQLKafka Redis AWSKubernetes (k 8 s)Docker AI : Codex, Claude Code * .* .[ ] CPC, CPM, CPA , e CPM budget pacing Affiliate , , , , Kafka, Apache Spark AWS Docker, Kubernetes AI KPI AI AI ( API, ) [ ]() / ()() / / , , , , . , 1 . ( )AI , . .[ ][ ] : : - 1 (Live Coding) - 2 - - . : [email protected][] . , . 3 , 100% . , ., .",1544-7199cs@musinsa.com,https://kr.linkedin.com/company/musinsacom,MUSINSA,https://corp.musinsa.com/ko/images/common/musinsa_logo_b.svg,,,,https://corp.musinsa.com/ko,,"2001 2005 , 2009 . ' ' . .
+
+ . ' ' 2018 , ' ' . 2020 ' ' '' .
+
+ No. 1 .
+
+- : https://www.musinsacareers.com/ko/home
+- : https://corp.musinsa.com/newsroom/press
+- : https://techblog.musinsa.com/",https://kr.linkedin.com/jobs/view/product-engineer-partner-ads-growth-at-musinsa-%EB%AC%B4%EC%8B%A0%EC%82%AC-4481539316,2027-03-24,,Product Engineer (Partner Ads & Growth),"[ ] . , . , . OCMP(One Core Multi Platform) . . 29 CM MUSINSA TECH[Product Engineer ]AI , . .
+• 
+• Product Engineer(PE) . PE AI , . PE , . . , PM . PE . . AI , . PM
+• . , .[ ] , Affiliate, . , . 
+• 
+• . . 
+• 
+• 
+• , , , 
+• , . . , . . , AI .[ ] Affiliate Java
+• Kotlin, Spring, JPA . , , , 
+• . e CPM, CTR, CVR . budget pacing . CPC, CPM, CPA , . Affiliate , , 
+• . AWS Kafka, Redis, Kubernetes . , , ., . PM
+• , , . AI 
+• 
+• 
+• 
+• , AI .[ ]Java Kotlin Spring 5 , , , 
+• 
+• , e CPM , 
+• , budget pacing, 
+• (EDA) , , , , , , , AI (Codex, Claude Code ) , [ ]Java/Kotlin Spring JPAMy SQLKafka Redis AWSKubernetes (k 8 s)Docker AI : Codex, Claude Code * .* .[ ] CPC, CPM, CPA , e CPM budget pacing Affiliate , , , , Kafka, Apache Spark AWS Docker, Kubernetes AI KPI AI AI ( API, ) [ ]() / ()() / / , , , , . , 1 . ( )AI , . .[ ][ ] : : - 1 (Live Coding) - 2 - - . : [email protected][] . , . 3 , 100% . , ., .",deep_site_email,en,"[ ] . , . , . OCMP(One Core Multi Platform) . . 29 CM MUSINSA TECH[Product Engineer ]AI , . . Product Engineer(PE) . PE AI , . PE , . . , PM . PE . . AI , . PM . , .[ ] , Affiliate, . , . . . , , , , . . , . . , AI .[…"
