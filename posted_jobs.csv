@@ -1,4 +1,56 @@
 Job Title,Job Type,Job Qualifications,Job Experience,Job Location,Job Field,Date Posted,Deadline,Job Description,Application,Company URL,Company Name,Company Logo,Company Industry,Company Founded,Company Type,Company Website,Company Address,Company Details,Job URL,Estimated Deadline,Salary Range
+Senior Software Engineering Process Manager,Full-time,Master's Degree,,,Information Technology,2026-09-29,2027-03-24,"About The Team & Mission 42 dot SDV(Software-Defined Vehicle) . (AD), SDV OS, Middleware, BSW, , Software Engineering . Software Engineering Process Manager .
+
+•
+
+• , , . . Agile Product Software V-Model Vehicle Software , , , , , End-to-End . (Work Product), , (Traceability) . Automotive SPICE(A-SPICE) ISO 26262(), ISO/SAE 21434(), ISO 21448(SOTIF), ISO 9001 , . , 42 dot Software Engineering Operating Model . Responsibilities Software Engineering Automotive SPICE ISO 9001 42 dot Software Engineering Process Framework . Agile Product Software V-Model Vehicle Software End-to-End . , , , ,
+
+• , , Lifecycle . Work Product, (R&R), Review Quality Gate . Process Tailoring . Automotive Compliance Automotive SPICE Process Reference Model Process Assessment Model . A-SPICE Process Assessment Capability Level Gap Analysis, , Assessment . ISO 26262(Functional Safety), ISO/SAE 21434(Cyber Security), ISO 21448(SOTIF) Software Engineering Process .
+
+•
+
+•
+
+• SOTIF Lifecycle . SDV . Engineering Process , Pilot . . , Work Product , Assessment Continuous Process Improvement . , , (Change Management) .
+
+• Tier Supplier
+
+• , . Engineering Platform ALM/PLM Engineering Platform Jira, Dev Ops Tool-Chain
+
+• . Engineering Work Product Master Data ,
+
+•
+
+•
+
+•
+
+• End-to-End Traceability . , , Engineering Asset , Engineering Platform .
+
+•
+
+•
+
+• , . Qualifications Automotive Software Engineering, Software Process Engineering, Process Quality, Process Improvement 5 Automotive SPICE Software Engineering Process , SW Lifecycle
+
+•
+
+•
+
+•
+
+•
+
+• Software Engineering Process, Work Product, Quality Gate, Configuration Management Change Management Agile V-Model ,
+
+• , Preferred Qualifications Automotive SPICE Assessment ISO 26262(), ISO/SAE 21434(), ISO 21448(SOTIF) OEM Tier 1 Supplier Automotive Software
+
+• Product Software Vehicle Software , SW SW ISO 9001 Automotive SPICE Engineering Work Product, End-to-End Traceability Engineering Master Data ALM/PLM (Codebeamer, Polarion ) Jira Engineering Process Transformation, Process Governance Change Management . 42 dot , 42 dot Way 42 dot , Employee Engagement Program",partnership@42dot.ai,https://kr.linkedin.com/company/42dot,42dot,https://42dot.ai/icon.png,,,,https://42dot.ai/careers,"42dot Inc. 2026 42dot, Center A, 20, Changeop-ro 40beon-gil, Sujeong-gu, Seongnam","We envision a world where everything is connected and moves autonomously through a self-managing urban transportation operating system. We are spearheading the transition to SDV (software-defined vehicle) with software and AI. 
+
+We are developing diverse SDV technologies that continuously provide
+vehicle updates and services based on data for user-centric and safe mobility.
+
+If you want to create a new future of mobility through software, AI, and automotive vehicles, check out our job openings. Come ride with us!",https://kr.linkedin.com/jobs/view/senior-software-engineering-process-manager-at-42dot-4505620581,2027-03-24,
 Commercial Operations,Full-time,,,,Food and Beverage Manufacturing,2026-10-28,2027-03-24,"Job Description Inbound Supply Strategy & Execution Co-develop and execute regional inbound supply strategies to ensure sustainable, competitive, and reliable supply of raw materials and packaging materials. Collaborate closely with Strategic Sourcing, SQA, Supply Chain, Manufacturing, and other stakeholders to ensure successful strategy execution. Drive continuous improvement initiatives to enhance supply chain efficiency, service performance, and operational excellence. Supply Risk Management Own the end-to-end identification, assessment, and mitigation of supply risks for assigned categories. Proactively identify and manage supply risks related to supplier capacity, supply concentration, logistics disruptions, regulatory requirements, and business continuity. Lead issue resolution and escalation management to minimize operational and Commercial impacts. Develop and maintain robust contingency plans and alternative supply strategies to ensure uninterrupted material availability. Supplier Operational Performance Management Serve as the primary operational interface between suppliers and internal stakeholders. Manage supplier operational performance through defined KPIs, including service level, responsiveness, and delivery reliability. Collaborate with suppliers on demand forecasting and capacity planning to support supply-demand alignment and ensure supply continuity. Drive continuous improvement initiatives with suppliers to enhance operational performance, service levels, and supply resilience. Operational Excellence & Cross-Functional Collabration Partner closely with Supply Chain teams and actively participate in SMR and related planning processes to ensure effective information flow and supply alignment. Coordinate material availability planning and inventory optimization initiatives with Supply chain, Manufacturing, and Strategic Sourcing teams. Monitor and continuously improve key operational metrics, including: OTIF, Inventory Management, Supplier Service Performance and Supply Continuity. Ensure effective deployment of operational processes and best practices across the region to strengthen operational effectiveness and execution excellence. Value Creation Partner with Strategic Sourcing, SQA, and other stakeholders to identify, develop, and implement value creation initiatives, including cost optimization, Total Cost of Ownership (TCO) improvement, productivity enhancement, and supply chain efficiency programs. Drive inventory optimization and inventory management improvements to enhance working capital performance. Lead logistics and inbound supply cost optimization initiatives while maintaining required service level and supply reliability. Supplier Quality & Compliance Partner closely with SQA team to ensure suppliers consistently meet quality, food safety, and regulatory requirements. Support supplier quality incident investigations, risk assessments, and crisis management activities to minimize business impact. Ensure all supply-related activities comply with company policies, internal control requirements, and applicable compliance standards.",https://www.mars.com,https://www.linkedin.com/company/mars,Mars,https://media.licdn.com/dms/image/v2/C4D0BAQFxhsUQuX5Qyg/company-logo_200_200/company-logo_200_200/0/1630500222462/mars_logo?e=2147483647&v=beta&t=jsmVL7oYJsWKf0zRx9Gag4sYJGfcSxBZYSOWStHX7H4,Food and Beverage Manufacturing,,Privately Held,https://www.mars.com,"McLean, Virginia","We’re a unified force of 170,000+ Associates, taking action every day toward the world we want tomorrow. 
 
 Our Five Principles have kept us true to ourselves and to our commitment to treat others in ways that are consistent with those values. Having stood the test of time, these principles will continue, keeping us free to move quickly and plan for the future.
@@ -5229,8 +5281,3 @@ While you may think that only engineers and mathematicians work at ASML, you'll 
 If you love to tackle challenges and innovate in a collaborative, supportive and inclusive environment with all the flexibility and freedom to unleash your full potential, ASML is the place to be.
 
 Join us!",https://kr.linkedin.com/jobs/view/principle-software-engineer-at-asml-4503017038,2027-03-20,
-[Robotics Lab] Learning-based Bi-manipulation Model Development,Full-time,Master's Degree,3 - 5 Years,,Information Technology,2026-12-17,2027-03-20,"Who we are We are responsible for developing End-to-End manipulation models and real-time Fail Safe technologies that enable robots to safely perform complex bimanual manipulation tasks. Responsibilities In this role, we develop End-to-End manipulation models that directly predict robot control actions and implement real-time Fail Safe mechanisms to detect model uncertainty and operational anomalies, enabling action constraints, halts, retries, and safety recovery for reliable bimanual manipulation. E 2 E Manipulation Bimanual Manipulation Technology Development Developing Imitation Learning models Developing Vision Language Action models Improving VLA model performance using reinforcement learning Manipulation Fail-Safe Bimanual Manipulation Safety Assurance Technology Development Implementing AI model reliability-based safety control Improving Fail Safe performance using reinforcement learning Applying robot manipulation Fail Safe design experience Minimum Qualifications Master's degree or higher in Electrical Engineering, Artificial Intelligence, Computer Science, or a related field Minimum 3 years of professional experience in robot manipulation using IL, RL, or VLAExperienced in applying learning-based manipulation technology to dual-arm robots and Po CC/C++, Git, Python, Py Torch Preferred Qualifications Experience in commercializing robot manipulation solutions using E 2 E models Experience in improving VLA model performance using reinforcement learning Experience in developing fail-safe technologies for safe manipulation Others[Notes]In accordance with the employment protection laws, eligible candidates (disabled individuals, veterans, etc.) will receive preferential benefits during the process. Applications are accepted only through the Hyundai Motor Company career page, and any other methods are not allowed. The recruitment process may differ based on the timeline of the application submission, and the job post may close early if the position is filled. Additional assignments may be given during the interview rounds, if necessary. The recruitment schedule may be adjusted depending on the progress of the recruitment process. The expected position level specified in the job description may change based on each individual's experience and evaluation results. For any inquiries on recruitment, please refer to the [FAQs] or submit a ticket through '1: 1 Inquiries' on our webpage.[Precautions]If any of the following conditions apply, your acceptance may be revoked, or you may be subject to disadvantages in the selection process: If the information submitted during the recruitment process (including the application form) differs or cannot be proven in documentation If you are ineligible to work under company regulations If you are ineligible to travel abroad (for men, Korean nationals who have not completed military service or are not exempt from military service by the joining date)If you are unable to join the company on the start date designated by the company upon receiving the final offer Our company respects the trade secrets of third parties and strives to comply with relevant laws and regulations, such as The Unfair Competition Prevention and Trade Secret Protection Act. Please be careful not to disclose any confidential information related to your former/current workplace or to violate the confidentiality obligation of your former/current workplace, during the recruitment process. Violation may result in disadvantage in the recruitment process. Position: Research Engineer, Senior Research Engineer.",https://www.hyundai.com/worldwide/en/careers,https://kr.linkedin.com/company/hyundai-motor-company,Hyundai Motor Company,https://www.hyundai.com/etc/designs/hyundai/ww/en/images/common/logo.png,Media & Entertainment,,,https://www.hyundai.com/worldwide/en,,"Our mission is clear: to become a lifelong mobility partner for our customers and communities by creating meaningful progress through clean energy, connected technology, and human-centered innovation.
-
-Hyundai Motor Company is a global mobility leader committed to shaping a better future. With more than 120,000 employees across 200+ countries, we are redefining the way the world moves, not just through innovation in automotive design, but through bold investments in smart mobility, sustainability, and technology.
-
-Each year, we bring over 4.6 million vehicles to drivers around the globe – from award-winning sedans to cutting-edge electric and hydrogen-powered solutions.",https://kr.linkedin.com/jobs/view/robotics-lab-learning-based-bi-manipulation-model-development-at-hyundai-motor-company-4459275125,2027-03-20,
