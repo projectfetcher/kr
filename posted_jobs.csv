@@ -1,4 +1,81 @@
 Job Title,Job Type,Job Qualifications,Job Experience,Job Location,Job Field,Date Posted,Deadline,Job Description,Application,Company URL,Company Name,Company Logo,Company Industry,Company Founded,Company Type,Company Website,Company Address,Company Details,Job URL,Estimated Deadline,Salary Range
+eDrive_Charging Protocol Test Engineer (ID: MER0004AHL),Full-time,Bachelor's Degree,3 - 5 Years,",",Information Technology,2026-12-08,2027-03-25,"How to apply? 1) Access - https://jobs. mercedes-benz. com/en 2) Search for Job-ad-Number (ID: MER 0004 AHL)3) Submit your resume, (if yes for veterans, persons with disabilities) a certification : ~1/10 ( . .)File Name : CV_Kim Benz .[Job Description][ENG}Protocol & Communication Analysis (Software/Log)Protocol & Communication Analysis (Software/Log).
+
+• Analyze complex charging communication protocol logs (ISO 15118, DIN 70121, IEC 61851, OCPP) captured during lab and field testing.
+
+• Inspect CAN, CAN FD, and Ethernet traffic using diagnostic and debugging tools (e. g., Vector CANoe/CANalyzer, Wireshark).
+
+• Investigate handshake failures, timing issues, and state machine deviations between BEV/PHEV and South Korean DC/AC chargers. Lab & Field Testing Execution
+
+• Execute structured and ad-hoc charging interoperability tests with prototype test vehicles across diverse domestic charging infrastructure.
+
+• Reproduce complex software bugs and protocol errors in controlled laboratory test benches.
+
+• Verify software patches, ECU firmware updates, and charging controller behaviors prior to field deployment. Issue Management & Root Cause Investigation
+
+• Document, track, and categorize charging anomalies and communication dropouts in issue management systems.
+
+• Collaborate closely with HQ software and ECU development teams in Germany as well as local CPOs to isolate root causes.
+
+• Validate countermeasure effectiveness through targeted re-testing and regression analysis. Test Process & Technical Documentation
+
+• Develop and update market-specific test cases reflecting evolving South Korean charging standards and EV regulations.
+
+• Consolidate test data, maturity assessments, and technical reports for internal stakeholders and global validation teams.[KOR]e Drive/ (e Drive Charging Protocol Test Engineer) (/)
+
+• (ISO 15118, DIN 70121, IEC 61851, OCPP)
+
+• (: Vector CANoe/CANalyzer, Wireshark ) CAN, CAN FD,
+
+• (BEV/PHEV) DC/AC (Handshake) , (State Machine)
+
+• /
+
+•
+
+• , ECU
+
+• ,
+
+• ECU (CPO)
+
+• (Regression Analysis)
+
+•
+
+• , Qualifications[ENG]Education Bachelor’s degree in automotive engineering, electrical engineering, computer science, software engineering or a relevant discipline. Experience Minimum 3 years of professional experience in automotive engineering related to electric vehicles, e Drive systems or charging systems. Practical experience in EV/HV systems, vehicle charging systems and relevant industry standards. Deep understanding of BEV/PHEV test methodologies and issue management processes. Experience in test and validation of automotive components/modules, including test strategies/concepts, test case creation, testing, documentation, and issue management. Experience using automotive tools for debugging, logging, and configuring ECUs. Good understanding of vehicle networking architectures such as CAN, Flex Ray, and Ethernet. Very good organization and cooperation in dynamic, interdisciplinary, and international project teams. Personal Skills High motivation and ability to work in a multicultural environment. Excellent communication skills in English and Korean, both written and verbal. Ability to multi-task, prioritize, and systematically analyze complex issues. Strong leadership and team-player capabilities with excellent networking abilities. Well-developed communication skills in a multicultural and international work environment. Positive, constructive and solution oriented Self-motivated and result-driven attitude Excellent MS office skills[Other Information]Recruitment Process - Mercedes-Benz Korea follows a structured recruitment process consisting of the following steps: 1) Document Screening 2) Personality & aptitude test 3) First Interview 4) Second Interview 5) Offer Discussion 6) Final Selection Recruitment Notice Applicants may apply for only one position currently open at Mercedes-Benz Korea (duplicate applications are not allowed). Only candidates who have no restrictions on overseas travel are eligible to apply. (For male applicants, military service must be completed or exempted.)Applicants eligible for employment protection (e. g., veterans, persons with disabilities) will be given preference in accordance with relevant laws. Mercedes-Benz Korea conducts its recruitment process in compliance with Article 7 of the Equal Employment Opportunity Act. If any information provided in the application or during the recruitment process is found to be false, unverifiable by documentation, or if fraudulent documents are submitted, the offer may be revoked or the applicant may face disadvantages in the process. In accordance with Article 11 of the Fair Hiring Procedure Act, applicants may request the return of submitted documents. However, documents submitted via the company website or email, or those voluntarily provided without the company’s request, are not subject to return.[KOR] (Education)
+
+• , , , (Experience)
+
+• , e Drive 3
+
+• EV/HV ,
+
+• BEV/PHEV
+
+• / , , , /
+
+• ECU ,
+
+• CAN, Flex Ray Ethernet
+
+• (Personal Skills)
+
+•
+
+• ( )
+
+•
+
+•
+
+•
+
+•
+
+•
+
+• MS Office [] : - - - 1 - 2 - - 1 . ( ) . ( ) (, ) . ( )- 7 . . 11 . , .",https://jobs.mercedes-benz.com/en2,https://kr.linkedin.com/company/mercedes-benz-korea,-,https://media.licdn.com/dms/image/v2/D560BAQHD7GDVMYX5EA/company-logo_200_200/B56ZfTD.KyHUAI-/0/1751592723493/mercedes_benz_korea_logo?e=2147483647&v=beta&t=dg9x1Wi1RIAVAPV3Gdl-vYJpQcGFK-vLaVki8X2P74o,,,,https://www.mercedes-benz.co.kr/,,"- ( ) - AG( AG) , 2003 1 1 . - 1926 . “ ” “ ” , - . - 65 , 24 , 74 . 11 - - ‘- ’ .",https://kr.linkedin.com/jobs/view/edrive-charging-protocol-test-engineer-id-mer0004ahl-at-mercedes-benz-korea-4504406948,2027-03-25,
 Recruiting Business Partner,Full-time,,,,Administration & Operations,2026-12-18,2027-03-25,"Recruiting Business Partner Recruiting Partner Team . . . Seniority . Leader Tech , . , . IT, , . , . , .
 
 • . Tech , IT, , . , , . , . . . , ., VC . / . . > > > > > , . . . "" .” TO , Business Partner . , . , . . !!",ir@toss.im,https://kr.linkedin.com/company/toss-bank,Toss Bank(),https://static.toss.im/assets/career/tosscareers-og.jpg?v=2,Finance & Banking,,,https://toss.im/career/jobs?company=토스뱅크,"2014--03377 Check our registration 142 Teheran-ro, Gangnam-gu, Seoul, South Korea",". (challenger bank) '' , .",https://kr.linkedin.com/jobs/view/recruiting-business-partner-at-toss-bank-%ED%86%A0%EC%8A%A4%EB%B1%85%ED%81%AC-4489550132,2027-03-25,
@@ -5536,15 +5613,3 @@ The impact we have on the world is made possible by focusing on our people. We r
 Because at Lam, we believe that when people are the priority and they’re inspired to unleash the power of innovation for a better world together, anything is possible. 
 
 Ready to help define the future of technology? Join us: www.lamresearch.com/careers",https://kr.linkedin.com/jobs/view/corporate-attorney-at-lam-research-4479943920,2027-03-23,
-(Seoul) (),Full-time,,,,Software Development,2026-12-08,2027-03-23,"This position is open for candidates who reside in Korea and have a Korean proficiency appropriate for working in a Korean business""Conquering cancer through AI""Lunit ""Learning Unit"" , AI . , . About The Team Legal & Compliance Team Compliance . 2, 2, 2 1 , . . About The Position , . , . . ( ) , , Requirements 3 8 IT (, , , IT, IP, Privacy) , , IT(, ) CV (resume) Document Screening Online Intro Interview Competency-based Interview Culture-fit Interview Onboarding , : ( 3) : ( 374 2, 5) : , , Benefits Benefits & Perks 3 1 ( ) 12, 000 (,) (Mac, 4 K ), 3 , , / Dev Ops 120 , .",https://www.lunit.io/en/careers,https://www.linkedin.com/company/lunit,Lunit Cancer Screening,https://media.licdn.com/dms/image/v2/D560BAQE7mt-lIhAZLQ/company-logo_200_200/B56ZpZQaqmJsAI-/0/1762434067514/lunit_logo?e=2147483647&v=beta&t=UosjafCT3NZjvXWjItYazNnkhAmwfR-ztAWICRULwFw,Software Development,,Public Company,https://www.lunit.io/en/,Seattle,"Conquer Cancer through AI.
-Lunit is a public company that develops medical AI software for cancer screening and treatment.
-
-Lunit AI can empower you to enhance diagnostic performance. Our AI for chest x-ray and 2D & 3D mammography has been validated through 100+ publications in peer-reviewed journals such as JAMA Oncology, Lancet Digital Health and Radiology, and is now in use in 3,500+ sites globally. 
- 
-< Lunit AI Suite for Radiology >
-• Lunit INSIGHT CXR, AI Solution for Chest X-ray
-• Lunit INSIGHT MMG, AI Solution for Mammography
-• Lunit INSIGHT DBT, AI Solution for Digital Breast Tomosynthesis
-• Lunit CXR Triage, AI solution for Chest X-ray Triage *emergency department use, available in the US only
-
-*If you are interested in Lunit Oncology, please visit Lunit Oncology’s LinkedIn page.",https://kr.linkedin.com/jobs/view/seoul-%EC%82%AC%EB%82%B4-%EB%B3%80%ED%98%B8%EC%82%AC-%EB%AF%B8%EA%B5%AD-at-lunit-cancer-screening-4495917253,2027-03-23,
