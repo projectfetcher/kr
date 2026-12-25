@@ -1,4 +1,6 @@
 Job Title,Job Type,Job Qualifications,Job Experience,Job Location,Job Field,Date Posted,Deadline,Job Description,Application,Company URL,Company Name,Company Logo,Company Industry,Company Founded,Company Type,Company Website,Company Address,Company Details,Job URL,Estimated Deadline,Salary Range
+Major Account Manager,Full-time,,,,Computer and Network Security,2026-12-17,2027-03-25,"Our Mission At Palo Alto Networks, we’re united by a shared mission—to protect our digital way of life. We thrive at the intersection of innovation and impact, solving real-world problems with cutting-edge technology and bold thinking. Here, everyone has a voice, and every idea counts. If you’re ready to do the most meaningful work of your career alongside people who are just as passionate as you are, you’re in the right place. Who We Are In order to be the cybersecurity partner of choice, we must trailblaze the path and shape the future of our industry. This is something our employees work at each day and is defined by our values: Disruption, Collaboration, Execution, Integrity, and Inclusion. We weave AI into the fabric of everything we do and use it to augment the impact every individual can have. If you are passionate about solving real-world problems and ideating beside the best and the brightest, we invite you to join us! We believe collaboration thrives in person. That’s why most of our teams work from the office full time, with flexibility when it’s needed. This model supports real-time problem-solving, stronger relationships, and the kind of precision that drives great outcomes. Job Summary Your Career The Major Account Manager partners with our customers to secure their entire digital experience. You’re motivated by the desire to solve critical challenges facing our customer’s secure environment, so you’re prepared to connect them with a solution for every stage of threat prevention. This role is a significant driver of company revenue and growth. As an experienced and dynamic sales professional, you’re responsible for leading and driving sales engagements. Palo Alto Networks is leading the charge in platformization, offering best-in-breed solutions that enable customers to build a truly zero-trust security architecture and navigate critical transformations. To ensure our sales team is equipped to guide customers, we've developed FLIGHT, an immersive onboarding program. Flight blends virtual and in-person learning at our headquarters, where new sales hires will participate in dynamic cohorts, fully dedicated to their training without customer distractions. This focused approach ensures they emerge as well-prepared sales professionals, ready to help customers leverage our comprehensive portfolio. Your Impact As an Account Manager, you will drive and orchestrate large complex sales cycles and work with our internal partners and teams to best serve the customer Your consultative selling experience will identify business challenges and create solutions for prospects and our customers Understand the competitive landscape and customer needs so you can effectively position the portfolio of Palo Alto Networks solutions Create clear goals and complete accurate forecasting through developing a detailed territory plan Leverage prospect stories to create a compelling value proposition with insights into value for that specific account Stay updated on industry news and trends, and how they affect Palo Alto Networks products and services Travel as necessary within your territory, and to company-wide meetings Qualifications Your Experience Experience and knowledge of Saa S-based architectures, ideally in a networking and/or security industry Demonstrated experience selling complex solutions, value selling, and/or consultative sales techniques Technical aptitude for understanding how technology products and solutions solve business problems Identifies problems, reviews data, determines the root causes, and provides scalable solutions Cultivate relationships with our channel partners to bring channel-centric go-to-market approach for our customers Demonstrates in depth knowledge of the full sales cycle and the ability to follow a structured sales process Ability to take a holistic approach to problem solving by understanding the bigger picture, and considering complex interrelationships and outcomes Excellent time management skills, and work with high levels of autonomy and self-direction Our Commitment We’re trailblazers that dream big, take risks, and challenge cybersecurity’s status quo. It’s simple: we can’t accomplish our mission without diverse teams innovating, together. We are committed to providing reasonable accommodations for all qualified individuals with a disability. If you require assistance or accommodation due to a disability or special need, please contact us at accommodations@paloaltonetworks. com. Palo Alto Networks is an equal opportunity employer. We celebrate diversity in our workplace, and all qualified applicants will receive consideration for employment without regard to age, ancestry, color, family or medical care leave, gender identity or expression, genetic information, marital status, medical condition, national origin, physical or mental disability, political affiliation, protected veteran status, race, religion, sex (including pregnancy), sexual orientation, or other legally protected characteristics. All your information will be kept confidential according to EEO guidelines. Is role eligible for Immigration Sponsorship? No. Please note that we will not sponsor applicants for work visas for this position.",learn@paloaltonetworks.com,https://www.linkedin.com/company/palo-alto-networks,Palo Alto Networks,http://www.paloaltonetworks.com/contact/etc/clientlibs/clean/imgs/pan-logo-dark.svg,Computer and Network Security,,Public Company,http://www.paloaltonetworks.com,"SANTA CLARA, California","Palo Alto Networks, the global cybersecurity leader, is shaping the cloud-centric future with technology that is transforming the way people and organizations operate. Our mission is to be the cybersecurity partner of choice, protecting our digital way of life. We help address the world's greatest security challenges with continuous innovation that seizes the latest breakthroughs in artificial intelligence, analytics, automation, and orchestration. By delivering an integrated platform and empowering a growing ecosystem of partners, we are at the forefront of protecting tens of thousands of organizations across clouds, networks, and mobile devices. Our vision is a world where each day is safer and more secure than the one before. For more information, visit www.paloaltonetworks.com.
+Phone: +1 408 738 7799",https://kr.linkedin.com/jobs/view/major-account-manager-at-palo-alto-networks-4465519618,2027-03-25,
 Snr Commercial Account Executive,Full-time,,,,Software Development,2026-12-23,2027-03-25,"At Snowflake, we are powering the era of the agentic enterprise. To usher in this new era, we seek AI-native thinkers across every function who are energized by the opportunity to reinvent how they work. You don’t just use tools; you possess an innate curiosity, treating AI as a high-trust collaborator that is core to how you solve problems and accelerate your impact. We look for low-ego individuals who thrive in dynamic and fast-moving environments and move with an experimental mindset — who rapidly test emerging capabilities to discover simpler, more powerful ways to deliver results. At Snowflake, your role isn't just to execute a function, but to help redefine the future of how work gets done. Snowflake Snowflake AI AI Data Cloud . , , , AI . AI . Korea Commercial Sales Korea Field Sales , SE, , Services Delivery .
 
 • AI . Korea Commercial , Territory Commercial AE Senior Account Executive . The impact you will make Commercial Territory , .
@@ -5562,64 +5564,3 @@ And we're providing jobs and opportunities to the local economies where our peop
 If you're a changemaker looking to make a change, come join us in our mission to refresh the world and make a difference.
 
 Learn more at: www.coca-colacompany.com/careers",https://kr.linkedin.com/jobs/view/senior-manager-policy-advocacy-communications-at-the-coca-cola-company-4496219115,2027-03-22,
-"Connectivity Part Lead - NPU / CCL, RDMA & PCIe",Full-time,Master's Degree,,,Administration & Operations,2026-12-16,2027-03-22,"AI Connectivity . (CCL), PCIe P 2 P.
-
-• RDMA , v LLM Prefill/Decode KV cache (NIXL, UCX), NVMe NPU (RDS) . scale-up/scale-out bring-up . NIC
-
-•
-
-• scale-up/scale-out . , . Responsibilities and Opportunities Connectivity — , , ,
-
-•
-
-• , ,
-
-• Runtime, Compiler, , CP/System Firmware, HW, API
-
-•
-
-• NIC
-
-•
-
-• (Broadcom, NVIDIA, AMD, ODM ) — , escalation , (CCL) — allreduce/allgather/all-to-all collective, ring/tree , multi-rail failover, abort
-
-• , (Ao T) PCIe P 2 P RDMA(Ro CEv 2) — verbs (SEND/WRITE/WRITE_WITH_IMM), QP
-
-• CQ , NPU-initiated networking v LLM Prefill/Decode KV cache (NIXL , UCX ) NVMe NPU (P 2 PDMA, dma-buf)
-
-• PCIe — ACS/ATS/IOMMU, PCIe , SR-IOV VF P 2 P, link down
-
-• completion timeout , NUMA
-
-• x GMI scale-up/scale-out bring-up — (netdev, RDMA verbs), Firmware mailbox, QEMU , (Ze Bu)
-
-• (GPU ) (, , )
-
-• , , CI Key Qualifications 10
-
-• —
-
-• , RDMA(Ro CEv 2 Infini Band) — verbs API, QP/CQ/MR , (PFC, DCQCN/ECN) (NCCL, RCCL, MPI ) — ring/tree , , multi-rail PCIe — P 2 P, ACS/ATS/IOMMU, PCIe , AER
-
-• TLP , SR-IOVLinux (netdev, RDMA , DMA) perftest
-
-•
-
-• Ideal Qualifications GPU
-
-• AI scale-up/scale-out (GPUDirect RDMA, NVLink, UALink )NIXL, UCX, Mooncake KV cache v LLM
-
-• SGLang Prefill/Decode NIC Firmware NIC
-
-• RDMA IP bring-up , NIC (mlx 5, bnxt_re ) NIC device-initiated networking(GPUDirect Async, NVSHMEM/IBGDA ) NVMe, P 2 PDMA, dma-buf, GPUDirect Storage Linux upstream Broadcom
-
-• NVIDIA PCIe
-
-• NIC ODM escalation (SONi C, g NMI/Open Config, UFM) QEMU , FPGA
-
-• pre-silicon
-
-• CI
-
-• Rebellions is committed to fostering a diverse and inclusive workplace. We are an equal opportunity employer and value diversity within our company. We do not discriminate based on personal identity. Applicants who would like to contact us regarding the accessibility of our website or who need special assistance or a reasonable accommodation for any part of the application or hiring process may contact us at: recruit@rebellions. ai.",https://rebellions.ai/careers/,https://kr.linkedin.com/company/rebellions-ai,Rebellions,https://rebellions.ai/wp-content/uploads/2025/08/logo-dark-bg.svg,Oil & Gas / Energy,,,https://rebellions.ai/,"3F, 6 Jeongjail-ro 156beon-gil, Bundang-gu, Seongnam",AI .,https://kr.linkedin.com/jobs/view/connectivity-part-lead-npu-ccl-rdma-pcie-at-rebellions-4496579042,2027-03-22,
