@@ -22090,3 +22090,85 @@ AI
 • . AI , aka K-Fold . K-Fold co-folding . . co-folding : – , – , , beyone the rule of 5 (b Ro 5) . ADC, TPD . b Ro 5 
 • ADMET . , , . 
 • . : co-folding, targeted protein degradation (TPD), PROTAC, molecular glues, peptide drugs, cyclic peptides, antibody–drug conjugates (ADCs), protein–nucleic acid interactions. 5. ADMET In vitro, in vivo, clinical (pharmacokinetic) . . ligand-based , foundation models, . (metabolic site) (metabolites) .- (drug-drug interaction) . (toxicophore) . : pharmacokinetics, DMPK, toxicity, data imbalance, structural alerts. . . AI, , , , . AI Hyper Lab , . AI . agentic AI, coding agent, AI co-scientist, autonomous labs , . AI transformation (AX) . . AI . . AI ,AI . . . ––– , . professional ownership , . . . . & . , . , . AI . AI transformation (AX) : AI (Claude Code, Open Claw ) , . (, job scheduler ) . . 3 / . ICLR, ICML, Neur IPS, AAAI, IJCAI, ECCV, ICCV, CVPR, SIGIR, WWW, ACL, EMNLP, KDD AI . Kaggle, Dacon ., , . Amazon Web Services .: Bedrock, Sage Maker, EC 2, S 3, Parallel Cluster, EBS/EFS/FSx . . . , 7~10 . 2 . 1 , 1 . , , , . . , ., . , , , . , 100 . 20 . . 3 . 20 . ( .) . . 1 ( ) . 20 PPT . . . 3 , 3 . . . . /",deep_careers_page,en,"? 10~15 , 9, 000 1 . , AI . AI (Saa S) ‘Hyper Lab’ , Hyper Lab . ? AI , . , , . ., , . . AI . AI . 1. Hyper Screening X AI . GFlow Net Rxn Flow , , , . 80% . AI . , ADMET, multi-objective optimization. . diastereomer…"
+878f1fd39e00218d,posted,2026-12-28T10:47:46.018742,40578,https://southkorea.mimusjobs.com/job/isp-engineer/,ISP Engineer,Full Time,Master's Degree,,",",Software Development,2026-12-25,2027-03-28,"1. ISP (ISP Algorithm Development).
+
+• RAW RGB , .
+
+• (Demosaicing), (Noise Reduction), (White Balance), (Color Correction), (Tone Mapping), (Gamma Correction), (Sharpening) ISP .
+
+• , , ISP . 2. (Image Sensor Characterization and Integration)
+
+• (Spectral Response), (Quantum Efficiency), (Dynamic Range), , (Linearity), (Pixel Architecture) CMOS .
+
+• Bayer , (Bit Depth), (Black Level), (Saturation), (Exposure), (Gain) RAW .
+
+• ISP . 3. ISP (ISP Simulation and Software Development)
+
+• ISP QBLACK .
+
+• ISP .
+
+• . 4. (Image Quality Evaluation and Validation)
+
+• SNR, , (Color Accuracy), (Sharpness), .
+
+• , ISP ISP .
+
+• . 5. (Imaging System Integration and Research)
+
+• , AI ISP .
+
+• ISP AI .
+
+• QBLACK ISP , (Computational Imaging) .
+
+• , , ,
+
+• ISP RAW-to-RGB
+
+• C/C++, Python
+
+• , , , CMOS
+
+• ,
+
+•
+
+• ISP , (Image Processing) 3
+
+• , , ISP , (: Qualcomm Spectra/Chromatix, Media Tek Imagiq, Arm Mali ISP, Ambarella CVflow, NVIDIA Jetson Argus )
+
+• ISP
+
+• , RAW
+
+• , (Computational Photography) AI
+
+•",https://www.qblackai.com/careers,https://www.linkedin.com/company/qblackai,QblackAI Inc.,https://media.licdn.com/dms/image/v2/D560BAQEKQfDz5auAcg/company-logo_200_200/B56ZWNEVMDGoAI-/0/1741828478047/qblackai_logo?e=2147483647&v=beta&t=3q-JsZPh2xO-OkIKuL6YukhU-mWijVsF3Oaq7JZyJMo,Software Development,,Privately Held,https://www.qblackai.com,,Accelerating computer vision system development with integrated HW-SW simulation platform,https://kr.linkedin.com/jobs/view/isp-engineer-at-qblackai-inc-4505513933,2027-03-28,,ISP Engineer,"1. ISP (ISP Algorithm Development).
+• RAW RGB , .
+• (Demosaicing), (Noise Reduction), (White Balance), (Color Correction), (Tone Mapping), (Gamma Correction), (Sharpening) ISP .
+• , , ISP . 2. (Image Sensor Characterization and Integration)
+• (Spectral Response), (Quantum Efficiency), (Dynamic Range), , (Linearity), (Pixel Architecture) CMOS .
+• Bayer , (Bit Depth), (Black Level), (Saturation), (Exposure), (Gain) RAW .
+• ISP . 3. ISP (ISP Simulation and Software Development)
+• ISP QBLACK .
+• ISP .
+• . 4. (Image Quality Evaluation and Validation)
+• SNR, , (Color Accuracy), (Sharpness), .
+• , ISP ISP .
+• . 5. (Imaging System Integration and Research)
+• , AI ISP .
+• ISP AI .
+• QBLACK ISP , (Computational Imaging) .
+• , , , 
+• ISP RAW-to-RGB 
+• C/C++, Python 
+• , , , CMOS 
+• , 
+• 
+• ISP , (Image Processing) 3 
+• , , ISP , (: Qualcomm Spectra/Chromatix, Media Tek Imagiq, Arm Mali ISP, Ambarella CVflow, NVIDIA Jetson Argus )
+• ISP 
+• , RAW 
+• , (Computational Photography) AI 
+•",deep_careers_page,en,"1. ISP (ISP Algorithm Development). RAW RGB , . (Demosaicing), (Noise Reduction), (White Balance), (Color Correction), (Tone Mapping), (Gamma Correction), (Sharpening) ISP . , , ISP . 2. (Image Sensor Characterization…"
