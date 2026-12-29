@@ -1,4 +1,15 @@
 Job Title,Job Type,Job Qualifications,Job Experience,Job Location,Job Field,Date Posted,Deadline,Job Description,Application,Company URL,Company Name,Company Logo,Company Industry,Company Founded,Company Type,Company Website,Company Address,Company Details,Job URL,Estimated Deadline,Salary Range
+"Systems Software Engineer, NPU Management Interface",Full-time,,,,Information Technology,2026-12-21,2027-03-29,"About Furiosa AIFuriosa AI builds high-performance, high-efficiency AI compute for the Inference Era. Founded in 2017 by veteran semiconductor and AI algorithm engineers, Furiosa operates globally with offices in Korea and Silicon Valley, along with a compiler-focused R&D lab in Lisbon. Our vision is to make AI computing sustainable, enabling access to powerful AI for everyone on Earth. We solve the AI hardware energy and operational cost crisis at the architectural level, rather than through brute force, building the world's first truly AI-native compute platform to unlock the full potential of artificial intelligence for every enterprise. Key Responsibilities Design and develop the NPU Management Interface (MI) firmware/software enabling communication between Host/BMC and NPU devices Implement and maintain MCTP, PLDM, and custom MI command handling for out-of-band NPU management, monitoring, and control Develop device-management features over SMBus/IC, I 3 C, PCIe VDM, or custom sideband channels Integrate MI functionality into the NPU firmware, including: Health and error reporting Thermal and power telemetry Runtime status, utilization metrics, and debug information Ensure compliance with industry specifications by performing spec-driven design, implementation, and validation Support bring-up, interoperability testing, rack-scale platform integration, and system-level validation Develop test strategies and validation tools based on MCTP and PLDM specifications Perform protocol compliance testing, regression testing, and interoperability verification Minimum Qualifications Strong proficiency in embedded C or C++Experience with firmware development for NPU/accelerator, GPU, or So CUnderstanding of management protocols including MCTP (over IC/SMBus, I 3 C or PCIe VDM) and PLDMExperience with low-level interfaces: SMBus/IC, I 3 C, SPI, PCIe Ability to interpret complex protocol specifications and convert them into robust implementations Familiarity with device telemetry, sensor frameworks, watchdog/reset flows, and health monitoring Experience with system-level debugging using logic/protocol analyzers and low-level debug tools Knowledge of embedded systems, bare-metal or RTOS environments, and firmware lifecycle flows Preferred Qualifications Experience of BMC firmware stacks such as Open BMC, Redfish, IPMI, and PLDM device-model implementations Background in spec creation, requirement definition, or standards compliance validation Experience defining FRU data, power/thermal management policies, and diagnostics frameworks Familiarity with secure provisioning, firmware update mechanisms, and lifecycle state management Experience with large-scale datacenter or HPC system integration (rack-level management, telemetry aggregation)Contributions to firmware for accelerator, MCTP/PLDM implementations, or open-source system firmware projects Why Join Furiosa AIThe defining bottleneck of the AI era is building the right hardware and software stack to run it at global scale. Furiosa is solving this challenge holistically from the ground up. With our flagship chip, RNGD, in mass production today and our next-generation platform in development with Broadcom, we are proving that full-stack, tensor-native compute is the future of AI infrastructure. This is a pivotal moment to join our team, right as we accelerate our global expansion. At Furiosa, You Will Solve AI’s Most Urgent Challenge. Help build the high-performance, energy-efficient inference hardware and software required to fulfill the promise of advanced AI. Pioneer Full-Stack Co-Design. Work with teams that are architecting solutions from silicon up through the compiler (featuring innovations like Tensor Contraction Language and Virtual ISA) and serving frameworks. Ship Real-World Silicon, Software, and Solutions. Turn breakthrough technology into commercial deployment. RNGD is in mass production with TSMC and running live enterprise workloads for global leaders like LG AI Research and Samsung SDS. Partner With the Industry's Best. Collaborate across an elite global ecosystem that includes TSMC, Broadcom, SK Hynix, and GUC. Do Your Life’s Best Work. Join a brilliant, low-ego, mission-driven team in a high-trust environment that values autonomy, intellectual curiosity, and shared ambition. Contacttalent@furiosa. ai.",recruit@furiosa.ai,https://kr.linkedin.com/company/furiosaai,FuriosaAI,https://cdn.prod.website-files.com/6983a2bb2953d18a5d470871/6983a2bb2953d18a5d47091a_Furiosa%20footer%20logo.svg,Information Technology,,,https://www.furiosa.ai,180W PCIe inference RNGD PCIe Card,"FuriosaAI designs and develops data center accelerators for the most advanced AI models and applications. 
+
+Our mission is to make AI computing sustainable so everyone on Earth has access to powerful AI.
+
+Our Background
+Three misfit engineers with each from HW, SW and algorithm fields who had previously worked for AMD, Qualcomm and Samsung got together and founded FuriosaAI in 2017 to build the world’s best AI chips. 
+
+The company has raised more than $246 million, with investments from DSC Investment, Korea Development Bank, and Naver, the largest internet provider in Korea. We have partnered on our first two products with a wide range of industry leaders including TSMC, ASUS, SK Hynix, GUC, and Samsung. FuriosaAI now has over 240 employees across Seoul, Silicon Valley, and Europe.
+
+Our Approach
+We are building full stack solutions to offer the most optimal combination of programmability, efficiency, and ease of use. We achieve this through a “first principles” approach to engineering: We start with the core problem, which is how to accelerate.",https://kr.linkedin.com/jobs/view/systems-software-engineer-npu-management-interface-at-furiosaai-4454172446,2027-03-29,
 "Software Engineer, AI Agents, Seoul at a $30B AI Agent Company: Top of the Korean Market + Equity, Founding Korea Team",Full-time,,,",",Information Technology,2026-12-24,2027-03-29,"About The Job The client is hiring for this role, and Harper, an AI career agent, is on your side of the table. Skip the application form: just talk to Harper, and in a few minutes it learns your background, then puts the strongest profiles directly in front of the client's decision-makers. Start with Harper Job Title Software Engineer, Agent (Korea)Level Mid to senior engineer who has built and scaled production systems. You own AI agents end to end, from pilot to production, working directly with enterprise customers. Salary Globally competitive base + equity Location Seoul, South Korea (On-site)Language Fluency in English required. Company Description A leading platform for customer-facing AI agents, working with many of the world's biggest brands across telecom and media, commerce, financial services, and healthcare. Primarily an in-person company with growing offices across North America, Europe, and Asia, and now opening in Korea. Backed by top-tier Silicon Valley investors, with a product already live at global enterprises. What You'll Do Design and ship production-grade AI agents that are mission-critical and drive revenue for the company's largest customers, not prototypes. Own the Agent Development Life Cycle: from initial pilot through deployment and continuous iteration, building, tuning, and evolving agents in production. Partner directly with leaders at large enterprises and cutting-edge startups to understand their hardest problems and build agents that change how they operate at scale. Shape the platform: surface unmet needs from customer work, prototype new tools, and collaborate with research, product, and platform teams. Example projects: churn-saving agents for telecom and media, device-troubleshooting agents for commerce, industry-specific agent frameworks, and integrating the latest voice models at enterprise scale. Who You Are Experience building and scaling end-to-end production systems. Strong technical problem-solving in fast-changing, ambiguous environments. A builder and tinkerer with high agency: you find creative ways past obstacles and ship. Comfortable working directly with customers to understand their needs and solve real problems. Strong English and Korean, clear and persuasive with technical and non-technical audiences. Even better: production AI/LLM experience, founder or founding-engineer background, familiarity with eval frameworks, agent tooling, RAG and prompt engineering, and React, Type Script, or Go. Why Join Build agents that run in production for some of the world's biggest brands, at the company that defined the category. Top-of-market pay for Korea: a salary above leading Korean tech companies for the same level, plus a significant equity grant. Equity participation for eligible full-time employees, plus flexible PTO, family benefits, and parental leave. An in-person, high-intensity culture built around trust, customer obsession, and craftsmanship.",https://matchharper.com/jobs,https://kr.linkedin.com/company/matchharper,Harper,https://media.licdn.com/dms/image/v2/D560BAQFelY4-83IrDg/company-logo_200_200/B56aEeGnZJJQAE-/0/1791506413372/matchharper_logo?e=2147483647&v=beta&t=rP-fdizn6aSsuJMnjCZH4NLD6XFwRhvbFROzyAl5XBc,,,,https://matchharper.com,,"Harper is a conversational AI talent agent that lets you completely outsource your job hunt through a simple chat, extracting your deep career context to deliver highly intelligent matches.
 
 For the past 30 years, hiring has been driven by static resumes, the endless friction of applying to job posts, and outdated job boards. Harper disrupts this cycle with a purely candidate-centric conversational AI that understands your true value.
@@ -5027,53 +5038,3 @@ The company employs roughly 110.000 employees across operations in 130 countries
 Proteomics is a field that studies the roles of various proteins, their relationships, and their characteristics, and that can research proteins directly involved in disease occurrence and progression, using technology simultaneously analyze hundreds of proteins as accurate and exquisite.
 
 About 10 years ago, when there was no interest in proteomics in Korea, BERTIS Inc. pursued proteomics scientific research after seeing the global scaled potential. As a result, We have secured unique technology based on 25 million protein big data and A. I. and have grown into a leading proteomics company in Korea. And now, we are working hard to go beyond the Republic of Korea into a global representative proteomics company. We constantly communicate and endeavor with experts representing each field, including physicians, chemists, biologists, and engineers.",https://kr.linkedin.com/jobs/view/research-scientist-ai-for-proteomics-at-bertis-inc-4504650135,2027-03-25,
-[],Full-time,,,,Information Technology,2026-12-21,2027-03-25,"[Red ] CJ Red .
-
-• , ,
-
-• ID, Saa S .
-
-• (TTP) ,
-
-• . , . C 2 . LLM
-
-• AI
-
-• .[ ] TTP , MITRE ATT&CK /, , CI/CD
-
-• Saa S,
-
-•
-
-• ID AWS
-
-• Azure
-
-• GCP Kubernetes IAM , , Entra ID ID AD ID Saa S
-
-• OAuth AI TTP
-
-• LLM
-
-• AI , , AI (AI-DAST)
-
-•
-
-• AI (CVE) CVE Purple Team
-
-• (IAM, , ) ID(Entra ID ) AD ( , )Python, Go, Power Shell LLM/AI Kubernetes
-
-• CI/CD
-
-• ID
-
-• Saa S ( , OAuth , )C 2 (Cobalt Strike, Sliver, Mythic ) C 2 (BOF, Implant )
-
-• Social Engineering( )
-
-• Offensive CVE , , OSCP, OSEP, CRTO (AWS Security Specialty, CARTP ) [] > 1 > CFT(CJ Culture Fit Test) > 2 > / > () , () . . . . : 366 CJ .CJ ( Click) / .( .): 010-5721-7515 SNS : (ID: CJONS_Recruit)>>>QRCJ Olivenetworks",cs_ons@cj.net,https://kr.linkedin.com/company/cj-olivenetworks,CJ OliveNetworks,https://www.cjolivenetworks.co.kr/images/common/logo.svg,,,,https://www.cjolivenetworks.co.kr/,,"CJ 1995 IT , .
-
- 25 IT CJ (Digital Transformation) , AI, , 4 IT .
-
-CJ , , .
-Phone: 02-6252-0000",https://kr.linkedin.com/jobs/view/%EA%B2%BD%EB%A0%A5-%EB%A0%88%EB%93%9C%ED%8C%80-%EB%B3%B4%EC%95%88%EC%97%94%EC%A7%80%EB%8B%88%EC%96%B4-at-cj-olivenetworks-4495176969,2027-03-25,
